@@ -1,0 +1,258 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="css/styles.css">
+</head><body>
+<title>Học liệu pháp luật điều dưỡng</title>
+
+<!-- POPUP THÔNG BÁO -->
+<div id="myPopup" class="popup-overlay">
+  <div class="popup-content">
+    <button class="popup-close" onclick="closePopup()">×</button>
+
+    <h2></h2>
+    <p>
+      Uploaded by KieKhh based on the materials provided by MSc. Bui Vu Binh.
+    </p>
+
+    <button class="popup-button" onclick="closePopup()">
+      OK
+    </button>
+  </div>
+</div>
+
+
+
+<script src="js/popup.js"></script>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,650&display=swap">
+
+
+<header class="top">
+  <div class="brand">
+    <h1>Học liệu pháp luật điều dưỡng</h1>
+    <span>Bài 1, 2, 4, 5 · bản đồ văn bản nguyên văn · tra cứu tương kỵ, tương tác thuốc · thẻ ôn thi · cập nhật 30/11/2026</span>
+  </div>
+  <div class="seg" role="group" aria-label="Chế độ xem"><button type="button" data-view="topic" aria-pressed="true">Theo chủ đề</button><button type="button" data-view="doc" aria-pressed="false">Theo văn bản</button><button type="button" data-view="lecture" aria-pressed="false">Theo bài giảng</button><button type="button" data-view="drug" aria-pressed="false">Tra cứu thuốc</button><button type="button" data-view="ontap" aria-pressed="false">Ôn thi</button></div>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Tìm: biển tên, gia hạn, Điều 63, phụ cấp…" autocomplete="off" aria-label="Tìm trong bản đồ">
+    <ul class="results" id="results" hidden></ul>
+  </div>
+  <div class="chips" id="chips" aria-label="Lọc theo bài"><span class="lbl">Hiện</span></div>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" id="lang-vi" aria-pressed="true">VI</button>
+    <button type="button" id="lang-en" aria-pressed="false">EN</button>
+  </div>
+  <div class="lang-notice" id="lang-notice" hidden></div>
+  <div class="tools">
+    <button class="btn" id="expandAll" type="button">Mở tất cả</button>
+    <button class="btn" id="collapseAll" type="button">Thu gọn</button>
+    <button class="btn" id="fit" type="button">Vừa màn hình</button>
+  </div>
+</header>
+<main>
+  <div id="map"><svg id="svg" role="img" aria-label="Bản đồ tư duy pháp luật và chính sách y tế"></svg><div class="hint">Bấm một nút để mở nhánh và xem chi tiết · kéo để di chuyển · cuộn để phóng to</div></div>
+  <aside id="panel" aria-live="polite"></aside>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="js/app-core.js"></script>
+
+<section id="drugview" hidden aria-label="Tra cứu thuốc"><div id="drughost"></div></section>
+<section id="flashview" hidden aria-label="Ôn thi bằng thẻ">
+
+<div class="fc-wrap">
+ <div class="fc-head"><h2>Ôn thi bằng thẻ</h2><p>Câu hỏi trả lời ngắn của Bài 1, 2, 4, 5. Đọc câu hỏi, tự trả lời trong đầu rồi bấm thẻ hoặc nút "Xem đáp án" để xem đáp án, phần giải thích và căn cứ. Đánh dấu "Đã thuộc" để lần sau chỉ ôn câu còn yếu; đánh dấu chỉ lưu trên trình duyệt của bạn.</p></div>
+ <div class="fc-bar">
+  <div class="seg" id="fc-filter" role="group" aria-label="Chọn bài"></div>
+  <button class="btn" id="fc-shuffle" type="button">Xáo trộn</button>
+  <label class="fc-check"><input type="checkbox" id="fc-onlyweak"> Chỉ câu chưa thuộc</label>
+  <button class="btn" id="fc-reset" type="button">Xóa đánh dấu</button>
+ </div>
+ <div class="fc-prog"><span id="fc-pos"></span><div class="track"><div class="fill" id="fc-fill"></div></div><span id="fc-known"></span></div>
+ <div id="fc-stage"></div>
+ <div class="fc-keys">Phím tắt: Space hoặc Enter lật thẻ · ← → chuyển câu · 1 đã thuộc · 2 ôn lại</div>
+</div>
+<script src="js/flashcards.js"></script>
+</section>
+
+<template id="drugtpl"><style>
+/* Layout: dải tiêu đề + thẻ tab; mỗi tab là một "bàn tra cứu" hai cột (chọn thuốc | nhãn kết quả kiểu nhãn phụ dược phẩm) */
+:host{display:block;
+  --bg:#F5F7FA; --surface:#FFFFFF; --ink:#16243A; --muted:#566377; --line:#D6DEE8;
+  --navy:#1D4E89; --navy-soft:#E6EEF8; --crimson:#A8264B; --crimson-soft:#F8E6EC;
+  --amber:#9A5B00; --amber-soft:#FCF0DC; --teal:#0F6B62; --teal-soft:#DFF2EF; --grey-soft:#EEF1F5;
+  --focus:#1D4E89;
+  --f-ui:"Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:host(:not([data-theme="light"])){
+  --bg:#0F1724; --surface:#172234; --ink:#E7EDF5; --muted:#9FB0C6; --line:#2B3A52;
+  --navy:#7FB0EE; --navy-soft:#1C2E49; --crimson:#F08AA7; --crimson-soft:#3A1C28;
+  --amber:#F2B65C; --amber-soft:#3A2B12; --teal:#6FD3C4; --teal-soft:#123331; --grey-soft:#1E2A3D; --focus:#7FB0EE; color-scheme:dark}}
+:host([data-theme="dark"]){
+  --bg:#0F1724; --surface:#172234; --ink:#E7EDF5; --muted:#9FB0C6; --line:#2B3A52;
+  --navy:#7FB0EE; --navy-soft:#1C2E49; --crimson:#F08AA7; --crimson-soft:#3A1C28;
+  --amber:#F2B65C; --amber-soft:#3A2B12; --teal:#6FD3C4; --teal-soft:#123331; --grey-soft:#1E2A3D; --focus:#7FB0EE; color-scheme:dark}
+*{box-sizing:border-box}
+.wrap{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:20px 48px}
+header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--navy);padding-bottom:14px}
+.eyebrow{font:700 12px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--crimson)}
+h1{font-size:clamp(22px,4vw,30px);line-height:1.2;margin:6px 0 0;text-wrap:balance;font-weight:800}
+.meta{color:var(--muted);font-size:13px}
+.warn{margin:16px 0 0;background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 35%,transparent);border-radius:10px;padding:10px 14px;font-size:14px}
+.warn b{color:var(--amber)}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 0}
+nav.tabs a{font-weight:600;font-size:14px;text-decoration:none;color:var(--muted);padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+nav.tabs a[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:var(--surface)}
+nav.tabs a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+section.view{margin-top:20px}
+.intro{color:var(--muted);max-width:68ch;margin:0 0 14px}
+.desk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;align-items:start}
+@media (max-width:760px){.desk{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+label.lbl{display:block;font:700 11px/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.field{display:grid;gap:6px;margin-bottom:14px}
+input[type=search],select{width:100%;font:500 15px var(--f-ui);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 13px var(--f-ui);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 10px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy-soft);border-color:var(--navy);color:var(--navy);font-weight:700}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap}
+button.btn{font:600 14px var(--f-ui);border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--navy);background:var(--navy);color:var(--surface)}
+button.ghost{background:transparent;color:var(--navy)}
+/* result label */
+.label{border-radius:12px;border:2px solid var(--line);overflow:hidden;background:var(--surface)}
+.label .band{display:flex;align-items:center;gap:10px;padding:10px 14px;font:800 13px/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.label .body{padding:14px 16px;display:grid;gap:10px}
+.label h3{margin:0;font-size:19px;line-height:1.3}
+.kv{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 12px;font-size:14px}
+.kv dt{color:var(--muted);font-weight:600}
+.kv dd{margin:0}
+.src{font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.s-bad{border-color:var(--crimson)} .s-bad .band{background:var(--crimson-soft);color:var(--crimson)}
+.s-warn{border-color:var(--amber)} .s-warn .band{background:var(--amber-soft);color:var(--amber)}
+.s-time{border-color:var(--navy)} .s-time .band{background:var(--navy-soft);color:var(--navy)}
+.s-ok{border-color:var(--teal)} .s-ok .band{background:var(--teal-soft);color:var(--teal)}
+.s-none{border-color:var(--line)} .s-none .band{background:var(--grey-soft);color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:currentColor;flex:none}
+.list{display:grid;gap:10px;margin-top:14px}
+.mini{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.mini .tag{font:800 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:6px;white-space:nowrap}
+.tag.s-bad{background:var(--crimson-soft);color:var(--crimson)} .tag.s-warn{background:var(--amber-soft);color:var(--amber)} .tag.s-time{background:var(--navy-soft);color:var(--navy)} .tag.s-ok{background:var(--teal-soft);color:var(--teal)}
+.mini b{display:block}
+.mini span.sm{color:var(--muted);font-size:13px}
+h2{font-size:18px;margin:22px 0 10px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;font-size:13px}
+.legend span{display:inline-flex;gap:6px;align-items:center;padding:4px 9px;border-radius:999px}
+/* scenarios */
+.scen{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.scen details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.scen summary{cursor:pointer;font-weight:700;list-style:none}
+.scen summary::-webkit-details-marker{display:none}
+.scen summary small{display:block;font-weight:500;color:var(--muted)}
+.scen ol{margin:10px 0 0;padding-left:20px}
+.scen li{margin:4px 0}
+.scen .cite{font-size:12.5px;color:var(--muted);margin-top:8px}
+/* quiz */
+.qbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;max-width:780px}
+.qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:700 12px var(--f-mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.progress{height:6px;background:var(--grey-soft);border-radius:999px;margin:10px 0 14px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--navy);width:0}
+.qtext{font-size:17px;font-weight:600;margin:0 0 12px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;font:500 15px var(--f-ui);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt[disabled]{cursor:default}
+.opt.right{border-color:var(--teal);background:var(--teal-soft)}
+.opt.wrong{border-color:var(--crimson);background:var(--crimson-soft)}
+.explain{margin-top:12px;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0;font-size:14.5px}
+.explain b{color:var(--navy)}
+.score{font-size:28px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+.foot{margin-top:28px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:12px}
+.foot ol{padding-left:18px;margin:6px 0 0}
+@media (prefers-reduced-motion:no-preference){.progress i{transition:width .25s ease}}
+</style><div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow">Bài 5 · Sử dụng thuốc an toàn</div>
+      <h1>Tra cứu tương kỵ, tương tác và ôn tập</h1>
+    </div>
+    <div class="meta">Cập nhật 01/11/2026 · Dành cho sinh viên và điều dưỡng</div>
+  </header>
+  <p class="warn"><b>Chỉ là công cụ học tập.</b> Trang chỉ gồm các cặp thuốc có nguồn rõ ràng. Không thấy trong trang này <b>không</b> có nghĩa là an toàn. Luôn đối chiếu tờ hướng dẫn sử dụng, Dược thư quốc gia, bảng tương kỵ của bệnh viện và hỏi dược sĩ lâm sàng.</p>
+
+  <nav class="tabs" aria-label="Chọn chức năng">
+    <a href="#iv" data-view="iv">Tương kỵ đường truyền</a>
+    <a href="#tuong-tac" data-view="tuong-tac">Tương tác thuốc</a>
+    <a href="#tinh-huong" data-view="tinh-huong">Theo tình huống</a>
+    <a href="#on-tap" data-view="on-tap">Câu hỏi ôn tập</a>
+  </nav>
+
+  <!-- IV -->
+  <section class="view" id="v-iv">
+    <p class="intro">Chọn hai thuốc hoặc dịch truyền định dùng chung một đường truyền hoặc chạc chữ Y. Kết quả hiện dưới dạng nhãn cảnh báo.</p>
+    <div class="desk">
+      <div class="panel">
+        <div class="field"><label class="lbl" for="iv-a">Thuốc / dịch thứ nhất</label><select id="iv-a"></select></div>
+        <div class="field"><label class="lbl" for="iv-b">Thuốc / dịch thứ hai</label><select id="iv-b"></select></div>
+        <div class="btnrow"><button class="btn ghost" id="iv-swap" type="button">Đổi chỗ</button></div>
+      </div>
+      <div id="iv-out" aria-live="polite"></div>
+    </div>
+    <h2>Các cặp đã ghi nhận trong trang</h2>
+    <div class="legend">
+      <span class="tag s-bad">Tương kỵ</span><span class="tag s-warn">Thận trọng</span><span class="tag s-ok">Phù hợp</span>
+    </div>
+    <div class="list" id="iv-list"></div>
+  </section>
+
+  <!-- Interactions -->
+  <section class="view" id="v-tuong-tac" hidden>
+    <p class="intro">Gõ tên thuốc để lọc, rồi chọn các thuốc người bệnh đang dùng. Trang sẽ liệt kê các tương tác đã ghi nhận giữa chúng và việc điều dưỡng cần theo dõi.</p>
+    <div class="desk">
+      <div class="panel">
+        <div class="field"><label class="lbl" for="dd-q">Tìm thuốc</label><input id="dd-q" type="search" placeholder="Ví dụ: warfarin, tramadol, ciprofloxacin" autocomplete="off"></div>
+        <div class="chips" id="dd-chips" role="group" aria-label="Danh sách thuốc"></div>
+        <div class="btnrow" style="margin-top:12px"><button class="btn ghost" id="dd-clear" type="button">Bỏ chọn tất cả</button></div>
+      </div>
+      <div>
+        <div class="legend">
+          <span class="tag s-bad">Tránh hoặc theo dõi chặt</span><span class="tag s-warn">Theo dõi</span><span class="tag s-time">Tách giờ dùng</span>
+        </div>
+        <div id="dd-out" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenarios -->
+  <section class="view" id="v-tinh-huong" hidden>
+    <p class="intro">Chọn tình huống để xem các bước cần làm. Nội dung tóm tắt từ Bài 5 và các văn bản đang có hiệu lực.</p>
+    <div class="scen" id="scen"></div>
+  </section>
+
+  <!-- Quiz -->
+  <section class="view" id="v-on-tap" hidden>
+    <p class="intro">20 câu hỏi trắc nghiệm có giải thích. Chọn đáp án để xem đúng sai và lý do.</p>
+    <div class="qbox" id="quiz"></div>
+  </section>
+
+  <footer class="foot">
+    <b>Nguồn chính</b>
+    <ol>
+      <li>Bộ Y tế. Thông tư 23/2011/TT-BYT; Văn bản hợp nhất 07/VBHN-BYT (2018). Luật Khám bệnh, chữa bệnh 15/2023/QH15, Điều 63.</li>
+      <li>FDA. Ceftriaxone – update on interaction with calcium-containing products; 04/2009. Nhãn thuốc phenytoin sodium injection và natri bicarbonat (DailyMed).</li>
+      <li>Maison O, et al. Eur J Clin Pharmacol. 2019;75:179-187. Bertsche T, et al. Am J Health Syst Pharm. 2008;65:1834-40; Pharm World Sci. 2010;32:663-9. Kanji S, et al. Crit Care Med. 2010;38:1890-8.</li>
+      <li>Juurlink DN, et al. JAMA. 2003;289:1652-8. Battistella M, et al. Arch Intern Med. 2005;165:189-92. FDA Drug Safety Communication on opioids and benzodiazepines; 08/2016. Boyer EW, Shannon M. N Engl J Med. 2005;352:1112-20. Drew BJ, et al. J Am Coll Cardiol. 2010;55:934-47.</li>
+      <li>Quyết định 29/QĐ-BYT (2022); Thông tư 43/2018, 18/2026, 51/2017/TT-BYT; Nghị định 131/2020/NĐ-CP. Tờ hướng dẫn sử dụng ciprofloxacin, levothyroxin.</li>
+    </ol>
+  </footer>
+</div>
+
+</template>
+<script src="js/drug-reference.js"></script>
+
+
+<script src="js/language.js"></script>
+
+</body></html>

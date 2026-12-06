@@ -1,0 +1,994 @@
+{
+  "IV": [
+    {
+      "id": "ceftriaxon",
+      "n": "Ceftriaxon"
+    },
+    {
+      "id": "ca-gluconat",
+      "n": "Calci gluconat",
+      "g": [
+        "calci"
+      ]
+    },
+    {
+      "id": "ca-clorid",
+      "n": "Calci clorid",
+      "g": [
+        "calci"
+      ]
+    },
+    {
+      "id": "ringer",
+      "n": "Ringer lactat (có canxi)",
+      "g": [
+        "calci-dich"
+      ]
+    },
+    {
+      "id": "pn",
+      "n": "Dịch nuôi dưỡng tĩnh mạch có canxi",
+      "g": [
+        "calci-dich"
+      ]
+    },
+    {
+      "id": "phenytoin",
+      "n": "Phenytoin"
+    },
+    {
+      "id": "g5",
+      "n": "Glucose 5%",
+      "g": [
+        "glucose"
+      ]
+    },
+    {
+      "id": "g10",
+      "n": "Glucose 10%",
+      "g": [
+        "glucose"
+      ]
+    },
+    {
+      "id": "nacl",
+      "n": "Natri clorid 0,9%"
+    },
+    {
+      "id": "bicar",
+      "n": "Natri bicarbonat"
+    },
+    {
+      "id": "norad",
+      "n": "Noradrenalin",
+      "g": [
+        "catechol"
+      ]
+    },
+    {
+      "id": "dobu",
+      "n": "Dobutamin",
+      "g": [
+        "catechol"
+      ]
+    },
+    {
+      "id": "panto",
+      "n": "Pantoprazol (tĩnh mạch)"
+    },
+    {
+      "id": "pip",
+      "n": "Piperacillin-tazobactam"
+    },
+    {
+      "id": "imi",
+      "n": "Imipenem-cilastatin"
+    },
+    {
+      "id": "mau",
+      "n": "Máu, khối hồng cầu, chế phẩm máu"
+    },
+    {
+      "id": "vanco",
+      "n": "Vancomycin"
+    },
+    {
+      "id": "furo",
+      "n": "Furosemid"
+    },
+    {
+      "id": "mida",
+      "n": "Midazolam"
+    },
+    {
+      "id": "hep",
+      "n": "Heparin"
+    },
+    {
+      "id": "amio",
+      "n": "Amiodaron"
+    },
+    {
+      "id": "ins",
+      "n": "Insulin"
+    },
+    {
+      "id": "morph",
+      "n": "Morphin"
+    },
+    {
+      "id": "mero",
+      "n": "Meropenem"
+    },
+    {
+      "id": "onda",
+      "n": "Ondansetron"
+    }
+  ],
+  "SRC": {
+    "fda": "FDA, cập nhật 04/2009 về ceftriaxon và sản phẩm chứa canxi.",
+    "phe": "Nhãn phenytoin sodium injection (DailyMed).",
+    "bic": "Nhãn natri bicarbonat tiêm (FDA).",
+    "panto": "Bertsche 2010; Maison 2019.",
+    "icu": "Bertsche 2008.",
+    "blood": "Hướng dẫn truyền máu: chỉ dùng natri clorid 0,9% cùng máu, không thêm thuốc vào túi máu."
+  },
+  "IVR": [
+    [
+      "ceftriaxon",
+      "calci",
+      "bad",
+      "Ceftriaxon + canxi tĩnh mạch",
+      "Tạo kết tủa canxi–ceftriaxon trong đường truyền, có thể ở phổi và thận.",
+      "Trẻ ≤28 ngày tuổi: chống chỉ định khi cần canxi tĩnh mạch, kể cả khác đường truyền. Mọi lứa tuổi: không truyền đồng thời qua chạc chữ Y. Trên 28 ngày: có thể dùng lần lượt nếu tráng kỹ đường truyền bằng dịch tương hợp.",
+      "fda"
+    ],
+    [
+      "ceftriaxon",
+      "calci-dich",
+      "bad",
+      "Ceftriaxon + dịch có canxi",
+      "Tạo kết tủa canxi–ceftriaxon.",
+      "Không pha ceftriaxon vào Ringer lactat hoặc dịch có canxi. Trẻ ≤28 ngày tuổi: chống chỉ định khi đang truyền dịch có canxi. Trên 28 ngày: dùng lần lượt, tráng kỹ.",
+      "fda"
+    ],
+    [
+      "phenytoin",
+      "glucose",
+      "bad",
+      "Phenytoin + glucose",
+      "Phenytoin kém tan, kết tinh trong dung dịch glucose.",
+      "Chỉ pha trong natri clorid 0,9%; dùng màng lọc trên đường truyền; người lớn không quá 50 mg/phút (nguy cơ tụt huyết áp, loạn nhịp khi truyền nhanh).",
+      "phe"
+    ],
+    [
+      "phenytoin",
+      "nacl",
+      "ok",
+      "Phenytoin + natri clorid 0,9%",
+      "Dung môi được nhãn thuốc chấp nhận.",
+      "Pha theo nồng độ trên nhãn, dùng màng lọc, truyền chậm theo y lệnh; vẫn không trộn với thuốc khác.",
+      "phe"
+    ],
+    [
+      "bicar",
+      "calci",
+      "bad",
+      "Natri bicarbonat + muối canxi",
+      "Kết tủa hoặc vẩn đục (calci carbonat).",
+      "Không dùng chung đường truyền; tráng kỹ giữa hai thuốc hoặc dùng đường riêng.",
+      "bic"
+    ],
+    [
+      "bicar",
+      "catechol",
+      "bad",
+      "Natri bicarbonat + noradrenalin/dobutamin",
+      "Nhãn ghi tương kỵ với dung dịch natri bicarbonat.",
+      "Không bao giờ dùng chung đường truyền với thuốc vận mạch.",
+      "bic"
+    ],
+    [
+      "mau",
+      "glucose",
+      "bad",
+      "Máu + glucose",
+      "Glucose gây tan máu, ngưng kết hồng cầu.",
+      "Chỉ dùng natri clorid 0,9% cùng đường truyền máu.",
+      "blood"
+    ],
+    [
+      "mau",
+      "calci-dich",
+      "bad",
+      "Máu + Ringer lactat",
+      "Canxi trong dịch có thể gây đông máu trong dây truyền.",
+      "Chỉ dùng natri clorid 0,9% cùng đường truyền máu.",
+      "blood"
+    ],
+    [
+      "mau",
+      "calci",
+      "bad",
+      "Máu + canxi tĩnh mạch",
+      "Canxi có thể gây đông máu trong dây truyền.",
+      "Không tiêm thuốc vào đường truyền máu; dùng đường riêng.",
+      "blood"
+    ],
+    [
+      "mau",
+      "nacl",
+      "ok",
+      "Máu + natri clorid 0,9%",
+      "Dịch duy nhất được khuyến cáo dùng cùng máu.",
+      "Có thể dùng để mồi và tráng dây truyền máu.",
+      "blood"
+    ]
+  ],
+  "IVG": {
+    "panto": [
+      "warn",
+      "Pantoprazol tĩnh mạch + thuốc khác",
+      "Pantoprazol là thuốc hay gặp nhất trong các cặp tương kỵ tại chạc chữ Y ở hồi sức.",
+      "Dùng đường riêng, hoặc tráng trước và sau khi tiêm; kiểm tra cặp cụ thể với dược sĩ.",
+      "panto"
+    ],
+    "pip": [
+      "warn",
+      "Piperacillin-tazobactam + thuốc khác",
+      "Một trong những thuốc hay tương kỵ nhất khi truyền chung ở hồi sức.",
+      "Dùng lòng ống (lumen) riêng; kiểm tra từng cặp trên Stabilis hoặc với dược sĩ.",
+      "icu"
+    ],
+    "imi": [
+      "warn",
+      "Imipenem-cilastatin + thuốc khác",
+      "Một trong những thuốc hay tương kỵ nhất khi truyền chung ở hồi sức.",
+      "Dùng lòng ống (lumen) riêng; kiểm tra từng cặp trên Stabilis hoặc với dược sĩ.",
+      "icu"
+    ],
+    "mau": [
+      "bad",
+      "Máu + thuốc khác",
+      "Không trộn hoặc tiêm thuốc vào túi máu hay đường truyền máu.",
+      "Dùng đường truyền riêng cho thuốc.",
+      "blood"
+    ]
+  },
+  "DR": [
+    [
+      "enalapril",
+      "Enalapril",
+      [
+        "ucmc"
+      ]
+    ],
+    [
+      "captopril",
+      "Captopril",
+      [
+        "ucmc"
+      ]
+    ],
+    [
+      "lisinopril",
+      "Lisinopril",
+      [
+        "ucmc"
+      ]
+    ],
+    [
+      "perindopril",
+      "Perindopril",
+      [
+        "ucmc"
+      ]
+    ],
+    [
+      "spironolacton",
+      "Spironolacton",
+      [
+        "giukali"
+      ]
+    ],
+    [
+      "amilorid",
+      "Amilorid",
+      [
+        "giukali"
+      ]
+    ],
+    [
+      "warfarin",
+      "Warfarin",
+      [
+        "warfarin"
+      ]
+    ],
+    [
+      "ibuprofen",
+      "Ibuprofen",
+      [
+        "nsaid"
+      ]
+    ],
+    [
+      "diclofenac",
+      "Diclofenac",
+      [
+        "nsaid"
+      ]
+    ],
+    [
+      "naproxen",
+      "Naproxen",
+      [
+        "nsaid"
+      ]
+    ],
+    [
+      "meloxicam",
+      "Meloxicam",
+      [
+        "nsaid"
+      ]
+    ],
+    [
+      "celecoxib",
+      "Celecoxib",
+      [
+        "nsaid"
+      ]
+    ],
+    [
+      "morphin",
+      "Morphin",
+      [
+        "opioid"
+      ]
+    ],
+    [
+      "oxycodon",
+      "Oxycodon",
+      [
+        "opioid"
+      ]
+    ],
+    [
+      "fentanyl",
+      "Fentanyl",
+      [
+        "opioid",
+        "sero"
+      ]
+    ],
+    [
+      "tramadol",
+      "Tramadol",
+      [
+        "opioid",
+        "sero"
+      ]
+    ],
+    [
+      "methadon",
+      "Methadon",
+      [
+        "opioid",
+        "qt"
+      ]
+    ],
+    [
+      "diazepam",
+      "Diazepam",
+      [
+        "benzo"
+      ]
+    ],
+    [
+      "midazolam",
+      "Midazolam",
+      [
+        "benzo"
+      ]
+    ],
+    [
+      "lorazepam",
+      "Lorazepam",
+      [
+        "benzo"
+      ]
+    ],
+    [
+      "fluoxetin",
+      "Fluoxetin",
+      [
+        "ssri"
+      ]
+    ],
+    [
+      "sertralin",
+      "Sertralin",
+      [
+        "ssri"
+      ]
+    ],
+    [
+      "escitalopram",
+      "Escitalopram",
+      [
+        "ssri",
+        "qt"
+      ]
+    ],
+    [
+      "paroxetin",
+      "Paroxetin",
+      [
+        "ssri"
+      ]
+    ],
+    [
+      "linezolid",
+      "Linezolid",
+      [
+        "sero"
+      ]
+    ],
+    [
+      "haloperidol",
+      "Haloperidol",
+      [
+        "qt"
+      ]
+    ],
+    [
+      "ondansetron",
+      "Ondansetron",
+      [
+        "qt"
+      ]
+    ],
+    [
+      "azithromycin",
+      "Azithromycin",
+      [
+        "qt"
+      ]
+    ],
+    [
+      "clarithromycin",
+      "Clarithromycin",
+      [
+        "qt",
+        "clari"
+      ]
+    ],
+    [
+      "levofloxacin",
+      "Levofloxacin",
+      [
+        "qt",
+        "quinolon"
+      ]
+    ],
+    [
+      "moxifloxacin",
+      "Moxifloxacin",
+      [
+        "qt",
+        "quinolon"
+      ]
+    ],
+    [
+      "amiodaron",
+      "Amiodaron",
+      [
+        "qt"
+      ]
+    ],
+    [
+      "domperidon",
+      "Domperidon",
+      [
+        "qt"
+      ]
+    ],
+    [
+      "digoxin",
+      "Digoxin",
+      [
+        "digoxin"
+      ]
+    ],
+    [
+      "glibenclamid",
+      "Glibenclamid",
+      [
+        "glib"
+      ]
+    ],
+    [
+      "cotrimoxazol",
+      "Co-trimoxazol",
+      [
+        "cotri"
+      ]
+    ],
+    [
+      "ciprofloxacin",
+      "Ciprofloxacin",
+      [
+        "quinolon"
+      ]
+    ],
+    [
+      "doxycyclin",
+      "Doxycyclin",
+      [
+        "tetra"
+      ]
+    ],
+    [
+      "calci-carbonat",
+      "Calci carbonat",
+      [
+        "cation"
+      ]
+    ],
+    [
+      "sat-sulfat",
+      "Sắt (II) sulfat",
+      [
+        "cation",
+        "iron"
+      ]
+    ],
+    [
+      "antacid",
+      "Thuốc kháng acid (Mg, Al)",
+      [
+        "cation"
+      ]
+    ],
+    [
+      "levothyroxin",
+      "Levothyroxin",
+      [
+        "levo"
+      ]
+    ]
+  ],
+  "DDI": [
+    [
+      "ucmc",
+      "giukali",
+      "bad",
+      "Ức chế men chuyển + lợi tiểu giữ kali",
+      "Tăng kali máu: ở người cao tuổi, nguy cơ nhập viện vì tăng kali tăng khoảng 20 lần (OR 20,3).",
+      "Kali máu, chức năng thận, điện tim, yếu cơ. Báo bác sĩ khi kali tăng.",
+      "Juurlink 2003, JAMA."
+    ],
+    [
+      "warfarin",
+      "nsaid",
+      "bad",
+      "Warfarin + NSAID",
+      "Xuất huyết tiêu hóa trên: nguy cơ khoảng gấp đôi (OR 1,9 với NSAID không chọn lọc; 1,7 với celecoxib).",
+      "Dấu hiệu chảy máu, phân đen, INR. Báo bác sĩ khi có y lệnh NSAID mới; gợi ý thuốc giảm đau khác.",
+      "Battistella 2005, Arch Intern Med."
+    ],
+    [
+      "opioid",
+      "benzo",
+      "bad",
+      "Opioid + benzodiazepin",
+      "Ức chế hô hấp, an thần sâu, tử vong (cảnh báo đóng khung của FDA, 2016).",
+      "Điểm an thần, nhịp thở, SpO₂; sẵn naloxon; liều thấp nhất, thời gian ngắn nhất.",
+      "FDA Drug Safety Communication, 08/2016."
+    ],
+    [
+      "sero",
+      "ssri",
+      "bad",
+      "Thuốc tăng serotonin + SSRI",
+      "Hội chứng serotonin: kích động, sốt, run, rung giật cơ, tăng phản xạ.",
+      "Tri giác, nhiệt độ, run, rung giật; báo bác sĩ ngay khi nghi ngờ.",
+      "Boyer & Shannon 2005, N Engl J Med."
+    ],
+    [
+      "sero",
+      "sero",
+      "bad",
+      "Hai thuốc tăng serotonin",
+      "Hội chứng serotonin.",
+      "Tri giác, nhiệt độ, run, rung giật; báo bác sĩ.",
+      "Boyer & Shannon 2005, N Engl J Med."
+    ],
+    [
+      "qt",
+      "qt",
+      "warn",
+      "Từ hai thuốc kéo dài QT trở lên",
+      "Kéo dài QT, xoắn đỉnh; nguy cơ tăng khi hạ kali, hạ magnesi, nhịp chậm.",
+      "Điện tim (QTc) theo y lệnh, kali, magnesi; báo khi ngất, hồi hộp.",
+      "Drew 2010, J Am Coll Cardiol (khuyến cáo AHA/ACCF)."
+    ],
+    [
+      "digoxin",
+      "clari",
+      "bad",
+      "Digoxin + clarithromycin",
+      "Ngộ độc digoxin: nguy cơ nhập viện tăng khoảng 12 lần.",
+      "Mạch chậm, buồn nôn, rối loạn thị giác; nồng độ digoxin theo y lệnh.",
+      "Juurlink 2003, JAMA."
+    ],
+    [
+      "glib",
+      "cotri",
+      "bad",
+      "Glibenclamid + co-trimoxazol",
+      "Hạ đường huyết: nguy cơ nhập viện tăng khoảng 6–7 lần.",
+      "Đường huyết mao mạch, vã mồ hôi, lú lẫn.",
+      "Juurlink 2003, JAMA."
+    ],
+    [
+      "warfarin",
+      "quinolon",
+      "warn",
+      "Warfarin + quinolon",
+      "Quinolon (ví dụ ciprofloxacin) có thể làm tăng tác dụng chống đông, tăng INR.",
+      "INR, dấu hiệu chảy máu; báo bác sĩ khi bắt đầu hoặc ngừng kháng sinh.",
+      "Tờ hướng dẫn sử dụng ciprofloxacin."
+    ],
+    [
+      "quinolon",
+      "cation",
+      "time",
+      "Quinolon + canxi, sắt, magie, nhôm",
+      "Tạo phức, giảm hấp thu kháng sinh: có thể thất bại điều trị.",
+      "Ciprofloxacin: uống ít nhất 2 giờ trước hoặc 6 giờ sau các thuốc này (theo tờ hướng dẫn sử dụng; khoảng cách khác nhau giữa các quinolon). Đề nghị dược sĩ, bác sĩ đổi giờ.",
+      "Tờ hướng dẫn sử dụng ciprofloxacin."
+    ],
+    [
+      "tetra",
+      "cation",
+      "time",
+      "Tetracyclin + canxi, sắt, kháng acid",
+      "Tạo phức, giảm hấp thu.",
+      "Tách giờ theo tờ hướng dẫn sử dụng; hỏi dược sĩ.",
+      "Tờ hướng dẫn sử dụng."
+    ],
+    [
+      "levo",
+      "cation",
+      "time",
+      "Levothyroxin + canxi, sắt, kháng acid",
+      "Giảm hấp thu levothyroxin.",
+      "Uống levothyroxin lúc đói, cách xa canxi, sắt khoảng 4 giờ (theo tờ hướng dẫn sử dụng).",
+      "Tờ hướng dẫn sử dụng levothyroxin."
+    ]
+  ],
+  "SC": [
+    {
+      "t": "Trước mỗi lần cho thuốc",
+      "s": "TT 23/2011 Điều 6; Luật KBCB Điều 63 khoản 3",
+      "steps": [
+        "Thông báo thuốc trong ngày; người bệnh hoặc người nhà ký Phiếu công khai.",
+        "Đối chiếu thuốc với y lệnh: tên, nồng độ, liều một lần, số lần/24 giờ, khoảng cách, thời điểm, đường dùng.",
+        "Kiểm tra hạn dùng, chất lượng cảm quan.",
+        "Định danh bằng 2 thông tin (họ tên + ngày sinh hoặc mã người bệnh), không dùng số giường.",
+        "Y lệnh bất thường: báo bác sĩ, không tự sửa."
+      ]
+    },
+    {
+      "t": "Nhiều đường truyền ở hồi sức",
+      "s": "Kanji 2013; Maison 2019; Bertsche 2008",
+      "steps": [
+        "Lập sơ đồ: lòng ống nào chạy thuốc gì.",
+        "Tách đường cho dịch nuôi dưỡng, máu, thuốc nguy cơ cao, thuốc pH cực đoan.",
+        "Kiểm tra từng cặp mới; không có dữ liệu thì không phối hợp.",
+        "Tráng trước và sau mỗi thuốc tiêm ngắt quãng.",
+        "Quan sát vẩn đục, kết tinh, đổi màu; dừng truyền nếu thấy. Nhờ dược sĩ rà soát."
+      ]
+    },
+    {
+      "t": "Chuẩn bị thuốc nguy cơ cao",
+      "s": "TT 21/2013 Phụ lục 8; ISMP 2024",
+      "steps": [
+        "Chuẩn bị ở nơi yên tĩnh, một người bệnh một lần; tránh bị gián đoạn.",
+        "Dùng nồng độ chuẩn, túi pha sẵn khi có (ví dụ kali clorid).",
+        "Kiểm tra kép độc lập với các thuốc, bước mà bệnh viện quy định.",
+        "Truyền bằng máy có thư viện thuốc; không bỏ qua giới hạn.",
+        "Theo dõi theo thông số: đường huyết, điểm an thần, INR, điện tim."
+      ]
+    },
+    {
+      "t": "Nghi ngờ một y lệnh",
+      "s": "TT 23/2011 Điều 6.1c; NĐ 131/2020",
+      "steps": [
+        "Dừng lại, đọc lại y lệnh, nhãn, Dược thư hoặc tờ hướng dẫn sử dụng.",
+        "Gọi người kê đơn theo SBAR; nhắc lại câu trả lời.",
+        "Hỏi dược sĩ lâm sàng về liều, tương tác, tương kỵ.",
+        "Chưa được giải quyết: báo bác sĩ cấp trên, điều dưỡng trưởng.",
+        "Ghi lại ai, lúc nào, quyết định gì; báo cáo sự cố nếu suýt gây hại."
+      ]
+    },
+    {
+      "t": "Người bệnh có phản ứng sau dùng thuốc",
+      "s": "TT 51/2017; QĐ 29/2022",
+      "steps": [
+        "Ngừng ngay thuốc nghi ngờ, đánh giá đường thở – hô hấp – tuần hoàn, gọi hỗ trợ và bác sĩ.",
+        "Phản vệ: xử trí theo phác đồ, hộp chống sốc.",
+        "Ghi tên thuốc, số lô, thời gian, biểu hiện, xử trí.",
+        "Gửi báo cáo ADR về khoa Dược càng sớm càng tốt; khoa Dược gửi Trung tâm DI&ADR (tử vong, đe dọa tính mạng: ≤7 ngày làm việc).",
+        "Ghi nhãn dị ứng rõ thuốc, phản ứng, mức độ chắc chắn."
+      ]
+    },
+    {
+      "t": "Phát hiện sai sót dùng thuốc",
+      "s": "TT 43/2018; TT 23/2011 Điều 7.4",
+      "steps": [
+        "Ưu tiên an toàn người bệnh: đánh giá, báo bác sĩ.",
+        "Báo ngay cấp trên trực tiếp.",
+        "Báo cáo sự cố qua bộ phận quản lý chất lượng; tổn hại nặng: báo cáo khẩn; tử vong: báo điện thoại trong 1 giờ.",
+        "Nếu có tổn hại do thuốc: báo thêm ADR.",
+        "Tham gia phân tích nguyên nhân hệ thống; không che giấu."
+      ]
+    },
+    {
+      "t": "Thuốc gây nghiện, hướng thần",
+      "s": "TT 18/2026",
+      "steps": [
+        "Để ngăn riêng, có khóa; điều dưỡng trực giữ, cấp phát theo y lệnh.",
+        "Ghi sổ ngay khi dùng; bàn giao đếm số lượng thực tế.",
+        "Thuốc dư hoặc người bệnh tử vong: trả lại có biên bản.",
+        "Lệch số lượng: không ký bàn giao, báo ngay cấp trên.",
+        "Nhầm lẫn, thất thoát: cơ sở báo cáo đột xuất trong 48 giờ."
+      ]
+    },
+    {
+      "t": "Người bệnh ra viện",
+      "s": "WHO High 5s; Mekonnen 2016; TT 26/2025",
+      "steps": [
+        "Lấy danh sách thuốc ở nhà và so với đơn ra viện.",
+        "Mỗi khác biệt: hỏi bác sĩ là cố ý hay sót.",
+        "Đưa một danh sách thuốc duy nhất, cập nhật.",
+        "Giải thích thay đổi; yêu cầu người bệnh nhắc lại (teach-back).",
+        "Dặn mang danh sách khi tái khám."
+      ]
+    },
+    {
+      "t": "Bệnh án điện tử ngừng hoạt động",
+      "s": "TT 13/2025",
+      "steps": [
+        "Lấy bản in hoặc bản ngoại tuyến y lệnh và phiếu thực hiện thuốc gần nhất.",
+        "Dùng mẫu giấy dự phòng; ghi giờ ngừng hệ thống.",
+        "Kiểm tra thủ công đủ 2 thông tin định danh và các bước đối chiếu.",
+        "Khi hệ thống chạy lại: nhập bổ sung từng liều, đối chiếu giấy với màn hình."
+      ]
+    }
+  ],
+  "Q": [
+    {
+      "q": "Đến 01/11/2026, văn bản nào vẫn là quy định chính về dùng thuốc trên khoa lâm sàng?",
+      "o": [
+        "Thông tư 23/2011/TT-BYT (hợp nhất 07/VBHN-BYT)",
+        "Thông tư 20/2017/TT-BYT",
+        "Thông tư 31/2012/TT-BYT",
+        "Quy chế bệnh viện 1997"
+      ],
+      "a": 0,
+      "e": "Thông tư 23/2011 còn hiệu lực và vẫn được Thông tư 55/2025, 18/2026 dẫn chiếu. TT 20/2017 hết hiệu lực từ 16/7/2026; TT 31/2012 hết hiệu lực từ 2021."
+    },
+    {
+      "q": "Điều nào của Luật Khám bệnh, chữa bệnh 2023 quy định việc kiểm tra, đối chiếu khi cấp phát thuốc cho người bệnh?",
+      "o": [
+        "Điều 63 khoản 3",
+        "Điều 69",
+        "Điều 100",
+        "Điều 27"
+      ],
+      "a": 0,
+      "e": "Điều 63 khoản 3 yêu cầu kiểm tra, đối chiếu, ghi thời gian cấp phát và theo dõi tai biến với người bệnh nội trú. Nghĩa vụ này đã có từ Luật 40/2009 (Điều 60), Luật 2023 nhắc lại."
+    },
+    {
+      "q": "Theo TT 23/2011, khi thấy y lệnh có liều vượt quy định, điều dưỡng phải làm gì?",
+      "o": [
+        "Báo bác sĩ điều trị hoặc bác sĩ trực",
+        "Tự giảm liều cho đúng",
+        "Vẫn thực hiện vì đã có y lệnh",
+        "Chờ dược sĩ đi buồng hôm sau"
+      ],
+      "a": 0,
+      "e": "Điều 6 khoản 1 điểm c: phát hiện bất thường (quá liều, đường dùng không hợp lý, tương tác) thì báo thầy thuốc điều trị hoặc thầy thuốc trực. Điều dưỡng không có thẩm quyền sửa y lệnh."
+    },
+    {
+      "q": "Thuốc dư do đổi y lệnh, chuyển khoa hoặc ra viện phải trả khoa Dược trong thời gian nào?",
+      "o": [
+        "24 giờ",
+        "48 giờ",
+        "72 giờ",
+        "Cuối tháng"
+      ],
+      "a": 0,
+      "e": "TT 23/2011 Điều 7 khoản 5: tổng hợp, trưởng khoa xác nhận và trả lại khoa Dược trong vòng 24 giờ."
+    },
+    {
+      "q": "Cách định danh người bệnh nào phù hợp nhất trước khi cho thuốc?",
+      "o": [
+        "Họ tên và ngày sinh hoặc mã người bệnh",
+        "Số giường",
+        "Hỏi \"Bác có phải bác Nam không?\"",
+        "Chẩn đoán trên bảng đầu giường"
+      ],
+      "a": 0,
+      "e": "Dùng ít nhất 2 thông tin định danh, hỏi câu mở để người bệnh tự nói tên. Số giường thay đổi khi chuyển giường, nằm ghép."
+    },
+    {
+      "q": "Ở trẻ 20 ngày tuổi đang truyền dịch có canxi, điều nào đúng với ceftriaxon?",
+      "o": [
+        "Chống chỉ định, kể cả khi truyền khác đường",
+        "Dùng được nếu tráng kỹ dây truyền",
+        "Dùng được nếu tiêm chậm",
+        "Chỉ cần đổi sang chạc chữ Y khác"
+      ],
+      "a": 0,
+      "e": "FDA (2009): trẻ ≤28 ngày tuổi chống chỉ định ceftriaxon nếu đang hoặc sẽ dùng canxi tĩnh mạch. Trẻ lớn hơn có thể dùng lần lượt nếu tráng kỹ."
+    },
+    {
+      "q": "Phenytoin tiêm nên pha trong dung dịch nào?",
+      "o": [
+        "Natri clorid 0,9%",
+        "Glucose 5%",
+        "Glucose 10%",
+        "Ringer lactat"
+      ],
+      "a": 0,
+      "e": "Phenytoin kết tinh trong glucose. Nhãn thuốc: chỉ pha natri clorid 0,9%, dùng màng lọc, người lớn ≤50 mg/phút."
+    },
+    {
+      "q": "Hai thuốc chưa có dữ liệu tương hợp khi truyền chung. Cách làm đúng?",
+      "o": [
+        "Dùng đường hoặc lòng ống riêng và hỏi dược sĩ",
+        "Truyền chung nếu dung dịch vẫn trong",
+        "Truyền chung với tốc độ chậm",
+        "Tráng sau khi truyền xong"
+      ],
+      "a": 0,
+      "e": "Không có dữ liệu thì không phối hợp. Nhiều tương kỵ hóa học không nhìn thấy được."
+    },
+    {
+      "q": "Biện pháp nào mạnh nhất để phòng tiêm nhầm kali clorid đậm đặc?",
+      "o": [
+        "Rút khỏi tủ khoa, dùng túi pha sẵn",
+        "Đào tạo lại điều dưỡng mới",
+        "Dán bảng nhắc nhở",
+        "Yêu cầu ký cam kết"
+      ],
+      "a": 0,
+      "e": "Theo thứ bậc hiệu quả (ISMP), chức năng cưỡng bức và loại bỏ nguy cơ mạnh hơn đào tạo, nhắc nhở."
+    },
+    {
+      "q": "Về kiểm tra kép độc lập, nhận định nào đúng?",
+      "o": [
+        "Nên dùng có chọn lọc cho thuốc, bước nguy cơ cao",
+        "Phải làm cho mọi thuốc",
+        "Có bằng chứng mạnh giảm sai sót",
+        "Người thứ hai chỉ cần xem kết quả của người thứ nhất"
+      ],
+      "a": 0,
+      "e": "Koyama 2020: chưa đủ bằng chứng về hiệu quả. Làm cho mọi thuốc sẽ thành hình thức. Người thứ hai phải tự tính lại, độc lập."
+    },
+    {
+      "q": "Mỗi lần bị gián đoạn khi cho thuốc làm sai sót lâm sàng tăng khoảng bao nhiêu?",
+      "o": [
+        "12,7%",
+        "1%",
+        "50%",
+        "Không thay đổi"
+      ],
+      "a": 0,
+      "e": "Westbrook 2010: mỗi lần gián đoạn tăng 12,7% sai sót lâm sàng; 4 lần gián đoạn làm nguy cơ sai sót nặng tăng gấp đôi."
+    },
+    {
+      "q": "Trên phiếu thực hiện thuốc điện tử, điều dưỡng nên xác nhận thuốc vào lúc nào?",
+      "o": [
+        "Ngay sau khi cho thuốc, bằng tài khoản của mình",
+        "Đầu ca cho tất cả các liều",
+        "Cuối ca",
+        "Khi có thời gian rảnh"
+      ],
+      "a": 0,
+      "e": "TT 23/2011 Điều 6.3b: đánh dấu sau khi thực hiện. TT 13/2025 Điều 3: chữ ký điện tử là của cá nhân, không dùng chung."
+    },
+    {
+      "q": "Quét mã vạch và phiếu thực hiện thuốc điện tử giảm sai sót thực hiện thuốc (không tính sai giờ) khoảng bao nhiêu trong nghiên cứu Poon 2010?",
+      "o": [
+        "41%",
+        "5%",
+        "90%",
+        "Không giảm"
+      ],
+      "a": 0,
+      "e": "Poon 2010 (NEJM): giảm 41,4% sai sót không liên quan thời gian và 50,8% biến cố bất lợi tiềm tàng; loại bỏ sai sót sao chép y lệnh."
+    },
+    {
+      "q": "Hệ thống không báo cảnh báo tương tác. Điều đó có nghĩa là gì?",
+      "o": [
+        "Chưa chắc an toàn – quy tắc có thể chưa được cài",
+        "Chắc chắn không có tương tác",
+        "Không cần kiểm tra nữa",
+        "Bác sĩ đã kiểm tra rồi"
+      ],
+      "a": 0,
+      "e": "Cảnh báo chỉ tốt bằng các quy tắc đã cài; nhiều hệ thống chưa có dữ liệu tương tác, chỉnh liều theo thận đầy đủ."
+    },
+    {
+      "q": "Người bệnh dùng ciprofloxacin và calci carbonat cùng lúc 8 giờ. Điều dưỡng nên làm gì?",
+      "o": [
+        "Đề nghị dược sĩ, bác sĩ tách giờ dùng",
+        "Tự dời ciprofloxacin sang buổi tối",
+        "Nghiền chung cho dễ uống",
+        "Không cần làm gì"
+      ],
+      "a": 0,
+      "e": "Canxi tạo phức làm giảm hấp thu ciprofloxacin; theo tờ hướng dẫn sử dụng, uống ciprofloxacin ít nhất 2 giờ trước hoặc 6 giờ sau. Đổi giờ cần ý kiến bác sĩ hoặc dược sĩ."
+    },
+    {
+      "q": "Phối hợp nào làm tăng nguy cơ ức chế hô hấp?",
+      "o": [
+        "Opioid + benzodiazepin",
+        "Paracetamol + vitamin C",
+        "Amoxicillin + paracetamol",
+        "Omeprazol + vitamin B1"
+      ],
+      "a": 0,
+      "e": "FDA (2016) yêu cầu cảnh báo đóng khung với phối hợp opioid và benzodiazepin. Theo dõi điểm an thần, nhịp thở, SpO₂; sẵn naloxon."
+    },
+    {
+      "q": "Phản ứng có hại gây đe dọa tính mạng phải được gửi báo cáo không muộn hơn bao lâu?",
+      "o": [
+        "7 ngày làm việc",
+        "15 ngày làm việc",
+        "Trước ngày 5 tháng sau",
+        "48 giờ"
+      ],
+      "a": 0,
+      "e": "QĐ 29/QĐ-BYT (2022): tử vong hoặc đe dọa tính mạng – sớm nhất có thể, không muộn hơn 7 ngày làm việc; nghiêm trọng khác 15 ngày; không nghiêm trọng gửi hằng tháng."
+    },
+    {
+      "q": "Tiêm nhầm thuốc do lấy sai ống thì báo cáo theo kênh nào?",
+      "o": [
+        "Báo cáo sự cố y khoa theo TT 43/2018",
+        "Chỉ báo cáo ADR",
+        "Không cần báo nếu người bệnh không sao",
+        "Chỉ báo miệng với đồng nghiệp"
+      ],
+      "a": 0,
+      "e": "Sai sót dùng thuốc là sự cố y khoa (TT 43/2018). TT 43/2018 không áp dụng cho ADR; nếu có tổn hại do thuốc có thể cần cả hai báo cáo. Báo cả sự cố suýt xảy ra."
+    },
+    {
+      "q": "Khi bàn giao ca thấy thiếu 1 ống morphin so với sổ, điều dưỡng nhận ca nên làm gì?",
+      "o": [
+        "Không ký, báo ngay cấp trên",
+        "Ký trước, bổ sung sau",
+        "Tự lấy ống khác bù vào",
+        "Ghi \"đủ\" để tránh rắc rối"
+      ],
+      "a": 0,
+      "e": "TT 23/2011 Điều 7.4: mất thuốc phải báo ngay. TT 18/2026: nhầm lẫn, thất thoát thuốc gây nghiện phải báo cáo đột xuất trong 48 giờ."
+    },
+    {
+      "q": "Cách dùng chatbot AI nào chấp nhận được?",
+      "o": [
+        "Nhờ giải thích khái niệm rồi tự kiểm chứng",
+        "Hỏi tương kỵ rồi làm theo ngay",
+        "Nhập tên và số giường người bệnh để hỏi chính xác hơn",
+        "Chép câu trả lời vào bệnh án"
+      ],
+      "a": 0,
+      "e": "Triplett 2025: ChatGPT chỉ đúng 50% câu hỏi thông tin thuốc. Không đưa dữ liệu định danh người bệnh vào công cụ công cộng (Luật Bảo vệ dữ liệu cá nhân 91/2025)."
+    }
+  ]
+}

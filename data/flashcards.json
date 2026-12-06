@@ -1,0 +1,1322 @@
+{
+  "QB": [
+    {
+      "n": 1,
+      "b": 1,
+      "q": "Pháp luật là gì?",
+      "a": "Hệ thống quy tắc xử sự chung do Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng sức mạnh của Nhà nước.",
+      "e": "Khái niệm có ba ý: (1) là quy tắc xử sự chung, áp dụng cho mọi người ở cùng hoàn cảnh chứ không cho riêng một người; (2) do Nhà nước đặt ra (ban hành) hoặc công nhận (thừa nhận, ví dụ tập quán, án lệ); (3) được bảo đảm bằng sức mạnh nhà nước, tức là có thể bị cưỡng chế khi không tuân theo. Đây là điểm khác pháp luật với đạo đức, nội quy hay phong tục.",
+      "c": "Lý luận nhà nước và pháp luật",
+      "k": [
+        "quy tắc xử sự chung",
+        "ban hành hoặc thừa nhận",
+        "sức mạnh của Nhà nước"
+      ]
+    },
+    {
+      "n": 2,
+      "b": 1,
+      "q": "Nêu ba chức năng chính của pháp luật.",
+      "a": "Điều chỉnh, bảo vệ và giáo dục.",
+      "e": "Chức năng điều chỉnh: đặt ra khuôn khổ cho quan hệ xã hội (ví dụ quan hệ người bệnh – người hành nghề). Chức năng bảo vệ: xử lý hành vi xâm phạm các quan hệ đó (ví dụ xử phạt hành vi tẩy xóa hồ sơ bệnh án). Chức năng giáo dục: tác động vào ý thức để mọi người tự giác tuân thủ (ví dụ phổ biến quy tắc ứng xử, đạo đức nghề nghiệp).",
+      "c": "Lý luận nhà nước và pháp luật",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 3,
+      "b": 1,
+      "q": "\"Nhà nước pháp quyền\" khác \"pháp chế\" ở điểm nào?",
+      "a": "Nhà nước pháp quyền là mô hình nhà nước quản lý xã hội bằng Hiến pháp, pháp luật và chính Nhà nước cũng phải tuân thủ; pháp chế là yêu cầu mọi chủ thể thực hiện nghiêm chỉnh, thống nhất pháp luật.",
+      "e": "Nhà nước pháp quyền trả lời câu hỏi \"Nhà nước tổ chức và vận hành theo nguyên tắc nào\": mọi quyền lực nhà nước bị giới hạn bởi Hiến pháp và luật. Pháp chế trả lời câu hỏi \"pháp luật được thực hiện thế nào\": nghiêm chỉnh, thống nhất ở mọi nơi. Trong bệnh viện, pháp chế thể hiện ở việc quy trình nội bộ phải phù hợp với thông tư, luật; tài liệu tiếng Anh dùng \"rule of law\" cho pháp quyền và \"legality\" cho pháp chế.",
+      "c": "Hiến pháp 2013, Điều 2, 8; lý luận",
+      "k": [
+        "Nhà nước pháp quyền",
+        "chính Nhà nước cũng phải tuân thủ",
+        "pháp chế",
+        "nghiêm chỉnh, thống nhất"
+      ]
+    },
+    {
+      "n": 4,
+      "b": 1,
+      "q": "Văn bản nào có hiệu lực pháp lý cao nhất ở Việt Nam?",
+      "a": "Hiến pháp.",
+      "e": "Hiến pháp là luật cơ bản của Nhà nước. Mọi văn bản khác (luật, nghị định, thông tư, quy định của bệnh viện) phải phù hợp với Hiến pháp; văn bản trái Hiến pháp bị xử lý (sửa đổi, bãi bỏ). Hiến pháp hiện hành được Quốc hội thông qua năm 2013.",
+      "c": "Hiến pháp 2013, Điều 119",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 5,
+      "b": 1,
+      "q": "Sắp xếp theo thứ bậc hiệu lực: thông tư, luật, nghị định, Hiến pháp.",
+      "a": "Hiến pháp → luật → nghị định → thông tư.",
+      "e": "Văn bản cấp dưới không được trái văn bản cấp trên: luật, nghị quyết của Quốc hội → nghị định của Chính phủ → thông tư của Bộ trưởng → quy định, quy trình của bệnh viện. Khi đọc một quy định, nếu thấy câu \"Chính phủ quy định chi tiết\" hoặc \"Bộ trưởng Bộ Y tế quy định chi tiết\", câu trả lời cụ thể nằm ở nghị định hoặc thông tư tương ứng.",
+      "c": "Luật BHVBQPPL 2025",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 6,
+      "b": 1,
+      "q": "Quy phạm pháp luật là gì?",
+      "a": "Quy tắc xử sự chung, có hiệu lực bắt buộc chung, do cơ quan, người có thẩm quyền ban hành và được Nhà nước bảo đảm thực hiện.",
+      "e": "Ba đặc điểm cần nhớ: tính bắt buộc chung (ai thuộc trường hợp đó đều phải theo), tính được áp dụng nhiều lần (không phải chỉ cho một vụ việc), và do cơ quan có thẩm quyền ban hành. Vì vậy một quyết định khen thưởng hay kỷ luật một người cụ thể không phải là quy phạm pháp luật, mà là văn bản áp dụng pháp luật.",
+      "c": "Luật BHVBQPPL 2025, Điều 3 khoản 1",
+      "k": [
+        "bắt buộc chung",
+        "có thẩm quyền ban hành",
+        "Nhà nước bảo đảm thực hiện"
+      ]
+    },
+    {
+      "n": 7,
+      "b": 1,
+      "q": "Kể tên ba bộ phận của một quy phạm pháp luật.",
+      "a": "Giả định, quy định, chế tài.",
+      "e": "Giả định: trong hoàn cảnh nào, với chủ thể nào. Quy định: phải làm gì, được làm gì, không được làm gì. Chế tài: hậu quả bất lợi nếu làm sai. Một điều luật không nhất thiết chứa đủ ba bộ phận; chế tài thường nằm ở văn bản khác như Nghị định xử phạt hoặc Bộ luật Hình sự.",
+      "c": "Lý luận nhà nước và pháp luật",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 8,
+      "b": 1,
+      "q": "Trong quy phạm \"người được phân công cấp phát thuốc phải đối chiếu họ tên, tên thuốc, liều, đường dùng trước khi cho dùng\", phần \"phải đối chiếu…\" là bộ phận nào?",
+      "a": "Bộ phận quy định.",
+      "e": "Phần \"người được phân công cấp phát thuốc\" là giả định (ai, khi nào). Phần \"phải đối chiếu…\" là quy định (cách xử sự bắt buộc). Phần chế tài không nằm trong Điều 63 mà ở văn bản xử phạt vi phạm hành chính, quy định kỷ luật hoặc Bộ luật Hình sự, tùy mức độ hậu quả.",
+      "c": "Luật KBCB 2023, Điều 63 khoản 3; lý luận",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 9,
+      "b": 1,
+      "q": "Quyết định của Bộ trưởng ban hành hướng dẫn chuyên môn có phải văn bản quy phạm pháp luật không?",
+      "a": "Không. Đó là văn bản hành chính dùng để ban hành hướng dẫn, kế hoạch, danh mục.",
+      "e": "Quyết định của Bộ trưởng (ví dụ Quyết định 122/QĐ-BYT về cảnh giác dược, Quyết định 5631/QĐ-BYT về quản lý kháng sinh) là văn bản hành chính, thường dùng để ban hành hướng dẫn chuyên môn. Bệnh viện vẫn phải thực hiện khi được giao, và các hướng dẫn này là chuẩn mực chuyên môn để đánh giá đúng sai khi có tranh chấp.",
+      "c": "Luật BHVBQPPL 2025",
+      "k": [
+        "Không",
+        "văn bản hành chính"
+      ]
+    },
+    {
+      "n": 10,
+      "b": 1,
+      "q": "Nghị quyết của Đảng (ví dụ 20-NQ/TW) có phải văn bản quy phạm pháp luật không?",
+      "a": "Không. Đây là văn bản định hướng chính sách, dẫn tới việc sửa luật và ban hành văn bản mới.",
+      "e": "Nghị quyết của Đảng không có hiệu lực pháp lý trực tiếp, nhưng là định hướng để Quốc hội, Chính phủ sửa luật và ban hành chính sách. Ví dụ Nghị quyết 20-NQ/TW (2017) đặt mục tiêu nhân lực, bảo hiểm y tế; Nghị quyết 57-NQ/TW thúc đẩy chuyển đổi số, dẫn tới yêu cầu bệnh án điện tử.",
+      "c": "Bài 4",
+      "k": [
+        "Không",
+        "định hướng chính sách"
+      ]
+    },
+    {
+      "n": 11,
+      "b": 1,
+      "q": "Kể ba thành phần của một quan hệ pháp luật.",
+      "a": "Chủ thể, khách thể và nội dung (quyền, nghĩa vụ).",
+      "e": "Chủ thể là các bên tham gia (người bệnh, điều dưỡng, bệnh viện). Khách thể là lợi ích được hướng tới và được bảo vệ (tính mạng, sức khỏe, danh dự, thông tin cá nhân). Nội dung là quyền và nghĩa vụ của các bên (ví dụ người bệnh có quyền được giữ bí mật; điều dưỡng có nghĩa vụ giữ bí mật).",
+      "c": "Lý luận nhà nước và pháp luật",
+      "k": [
+        "Chủ thể",
+        "khách thể",
+        "nội dung"
+      ]
+    },
+    {
+      "n": 12,
+      "b": 1,
+      "q": "Năng lực pháp luật dân sự của cá nhân có từ khi nào?",
+      "a": "Từ khi sinh ra và chấm dứt khi người đó chết; mọi cá nhân có như nhau.",
+      "e": "Năng lực pháp luật dân sự là \"tư cách\" có quyền và nghĩa vụ, mọi người đều có như nhau và không ai bị hạn chế trừ trường hợp luật quy định. Khác với năng lực hành vi dân sự (khả năng tự mình thực hiện quyền), năng lực pháp luật không phụ thuộc tuổi hay sức khỏe tâm thần. Một trẻ sơ sinh vẫn có quyền được khám, chữa bệnh.",
+      "c": "BLDS 2015, Điều 16",
+      "k": [
+        "Từ khi sinh ra",
+        "khi người đó chết",
+        "như nhau"
+      ]
+    },
+    {
+      "n": 13,
+      "b": 1,
+      "q": "Năng lực hành vi dân sự là gì?",
+      "a": "Khả năng của cá nhân bằng hành vi của mình xác lập, thực hiện quyền, nghĩa vụ dân sự.",
+      "e": "Năng lực hành vi dân sự phụ thuộc tuổi và khả năng nhận thức, làm chủ hành vi. Người thành niên (đủ 18 tuổi) thường có năng lực hành vi đầy đủ, trừ khi bị Tòa án tuyên bố mất, hạn chế năng lực hoặc có khó khăn trong nhận thức. Trong y tế, đây là căn cứ để xác định người bệnh tự ký đồng ý điều trị hay cần người đại diện.",
+      "c": "BLDS 2015, Điều 19",
+      "k": [
+        "bằng hành vi của mình"
+      ]
+    },
+    {
+      "n": 14,
+      "b": 1,
+      "q": "Ai có thẩm quyền tuyên bố một người mất năng lực hành vi dân sự?",
+      "a": "Tòa án, trên cơ sở kết luận giám định pháp y tâm thần.",
+      "e": "Điều dưỡng hoặc bác sĩ không có thẩm quyền tuyên bố một người mất năng lực hành vi. Tòa án quyết định theo yêu cầu của người có quyền, lợi ích liên quan, dựa trên kết luận giám định pháp y tâm thần. Tuy vậy, trong thực hành, người hành nghề vẫn phải đánh giá khả năng hiểu và quyết định của người bệnh tại thời điểm lấy đồng ý; nếu người bệnh không tự quyết được thì áp dụng Luật KBCB 2023, Điều 15.",
+      "c": "BLDS 2015, Điều 22 khoản 1",
+      "k": [
+        "Tòa án",
+        "giám định pháp y tâm thần"
+      ]
+    },
+    {
+      "n": 15,
+      "b": 1,
+      "q": "Nêu bốn dấu hiệu cơ bản của vi phạm pháp luật.",
+      "a": "Là hành vi (hành động hoặc không hành động), trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện.",
+      "e": "Thiếu một dấu hiệu thì không phải vi phạm pháp luật. Ví dụ: hành vi trái quy định nhưng do người không có năng lực trách nhiệm pháp lý thực hiện (người bệnh tâm thần đang lên cơn) thì không bị coi là vi phạm; tai biến xảy ra dù đã làm đúng quy trình thì không có hành vi trái pháp luật. Khi xét bồi thường còn cần thêm thiệt hại và quan hệ nhân quả.",
+      "c": "Lý luận nhà nước và pháp luật",
+      "k": [
+        "hành vi",
+        "trái pháp luật",
+        "có lỗi",
+        "năng lực trách nhiệm pháp lý"
+      ]
+    },
+    {
+      "n": 16,
+      "b": 1,
+      "q": "Lỗi cố ý trực tiếp là gì?",
+      "a": "Nhận thức rõ hành vi là nguy hiểm, thấy trước hậu quả và mong muốn hậu quả xảy ra.",
+      "e": "Lỗi cố ý trực tiếp là mức lỗi nặng nhất: người thực hiện biết rõ và mong muốn hậu quả xảy ra. Trong thực hành điều dưỡng hiếm gặp, nhưng có thể xuất hiện ở các hành vi như cố ý làm giả hồ sơ, cố ý tiết lộ thông tin người bệnh để trục lợi.",
+      "c": "BLHS 2015, Điều 10 khoản 1",
+      "k": [
+        "thấy trước hậu quả",
+        "mong muốn hậu quả xảy ra"
+      ]
+    },
+    {
+      "n": 17,
+      "b": 1,
+      "q": "Lỗi cố ý gián tiếp là gì?",
+      "a": "Thấy trước hậu quả có thể xảy ra, không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.",
+      "e": "Điểm phân biệt với cố ý trực tiếp là \"không mong muốn nhưng để mặc\". Ví dụ: biết rõ một thuốc không được dùng cho người bệnh có tiền sử dị ứng, thấy trước nguy cơ, không mong người bệnh bị sốc nhưng vẫn cho dùng vì ngại hỏi lại bác sĩ. Hậu quả xảy ra thì người đó có lỗi cố ý gián tiếp.",
+      "c": "BLHS 2015, Điều 10 khoản 2",
+      "k": [
+        "không mong muốn",
+        "để mặc"
+      ]
+    },
+    {
+      "n": 18,
+      "b": 1,
+      "q": "Lỗi vô ý vì quá tự tin là gì?",
+      "a": "Thấy trước hậu quả có thể xảy ra nhưng cho rằng sẽ không xảy ra hoặc ngăn ngừa được.",
+      "e": "Người vô ý vì quá tự tin có thấy trước nguy cơ nhưng đánh giá sai rằng mình kiểm soát được. Ví dụ: bỏ bước đối chiếu thuốc vì \"đã làm hàng nghìn lần, không thể nhầm\". Đây là lỗi vô ý, nhưng vẫn có thể phát sinh trách nhiệm kỷ luật, dân sự, thậm chí hình sự nếu hậu quả nghiêm trọng.",
+      "c": "BLHS 2015, Điều 11 khoản 1",
+      "k": [
+        "Thấy trước",
+        "cho rằng sẽ không xảy ra",
+        "ngăn ngừa được"
+      ]
+    },
+    {
+      "n": 19,
+      "b": 1,
+      "q": "Lỗi vô ý do cẩu thả là gì?",
+      "a": "Không thấy trước hậu quả, mặc dù phải thấy trước và có thể thấy trước.",
+      "e": "Vô ý do cẩu thả gồm hai vế: người đó \"phải thấy trước\" (vì quy trình, chuyên môn đòi hỏi) và \"có thể thấy trước\" (đủ điều kiện để thấy) nhưng đã không thấy. Ví dụ: không đọc phiếu theo dõi nên không nhận ra người bệnh đã được tiêm liều trước đó. Chuẩn mực \"phải thấy trước\" thường lấy từ quy trình chuyên môn, vì vậy nắm vững quy trình là cách tự bảo vệ.",
+      "c": "BLHS 2015, Điều 11 khoản 2",
+      "k": [
+        "Không thấy trước",
+        "phải thấy trước",
+        "có thể thấy trước"
+      ]
+    },
+    {
+      "n": 20,
+      "b": 1,
+      "q": "Kể năm loại trách nhiệm có thể cùng phát sinh từ một sự việc trong thực hành.",
+      "a": "Hình sự, dân sự, hành chính, kỷ luật và nghề nghiệp.",
+      "e": "Hình sự: khi hành vi cấu thành tội phạm (ví dụ BLHS Điều 315). Dân sự: bồi thường thiệt hại. Hành chính: phạt tiền, tước quyền sử dụng giấy phép. Kỷ luật: theo Luật Viên chức hoặc nội quy lao động. Nghề nghiệp: đình chỉ, thu hồi giấy phép hành nghề, xử lý vi phạm đạo đức. Một sai sót có thể cùng lúc phát sinh nhiều loại trách nhiệm.",
+      "c": "Lý luận; Bài 1",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 21,
+      "b": 1,
+      "q": "Vi phạm hành chính khác tội phạm ở điểm cơ bản nào?",
+      "a": "Vi phạm hành chính vi phạm quy định quản lý nhà nước nhưng không phải là tội phạm; tội phạm phải được quy định trong Bộ luật Hình sự và bị xử lý hình sự.",
+      "e": "Ranh giới nằm ở mức độ nguy hiểm và việc luật có quy định là tội hay không. Cùng một loại hành vi, khi hậu quả nhẹ có thể chỉ bị xử phạt hành chính; khi gây hậu quả nghiêm trọng thì có thể bị truy cứu trách nhiệm hình sự. Xử phạt hành chính do cơ quan hành chính (thanh tra, Ủy ban nhân dân…) quyết định; hình phạt chỉ do Tòa án quyết định.",
+      "c": "Luật XLVPHC 2012, Điều 2; BLHS 2015, Điều 8",
+      "k": [
+        "không phải là tội phạm",
+        "Bộ luật Hình sự"
+      ]
+    },
+    {
+      "n": 22,
+      "b": 1,
+      "q": "Kể các hình thức kỷ luật đối với viên chức.",
+      "a": "Khiển trách, cảnh cáo, cách chức (chỉ với viên chức quản lý), buộc thôi việc.",
+      "e": "Từ 01/7/2026, Luật Viên chức số 129/2025/QH15 thay luật năm 2010. Hình thức \"cách chức\" chỉ áp dụng với viên chức quản lý; viên chức không giữ chức vụ quản lý có thể bị khiển trách, cảnh cáo hoặc buộc thôi việc. Kỷ luật là trách nhiệm trong quan hệ công tác, độc lập với trách nhiệm hành chính, dân sự hay hình sự.",
+      "c": "Luật Viên chức 129/2025/QH15, Điều 35 khoản 1",
+      "k": [
+        "Khiển trách",
+        "cảnh cáo",
+        "cách chức",
+        "buộc thôi việc"
+      ]
+    },
+    {
+      "n": 23,
+      "b": 1,
+      "q": "Hai nguyên tắc đạo đức y sinh học \"làm điều tốt\" và \"không gây hại\" có nghĩa là gì?",
+      "a": "Làm điều tốt: hành động vì lợi ích tốt nhất của người bệnh. Không gây hại: tránh tổn hại không cần thiết cho người bệnh.",
+      "e": "Hai nguyên tắc thường đi cùng nhau và đôi khi phải cân nhắc: một can thiệp có lợi vẫn có thể gây khó chịu hoặc rủi ro (ví dụ đặt ống thông). Điều dưỡng cần chọn cách làm mang lại lợi ích lớn nhất với tổn hại nhỏ nhất, đồng thời tôn trọng quyền tự quyết của người bệnh và bảo đảm công bằng.",
+      "c": "Đạo đức y sinh học",
+      "k": [
+        "Làm điều tốt",
+        "lợi ích tốt nhất",
+        "Không gây hại",
+        "tổn hại không cần thiết"
+      ]
+    },
+    {
+      "n": 24,
+      "b": 1,
+      "q": "Hiến pháp 2013 ghi nhận quyền được bảo vệ, chăm sóc sức khỏe tại điều nào?",
+      "a": "Điều 38.",
+      "e": "Điều 38 Hiến pháp 2013 ghi nhận mọi người có quyền được bảo vệ, chăm sóc sức khỏe, bình đẳng trong việc sử dụng các dịch vụ y tế và có nghĩa vụ thực hiện các quy định về phòng bệnh, khám bệnh, chữa bệnh; nghiêm cấm các hành vi đe dọa cuộc sống, sức khỏe của người khác và cộng đồng. Đây là nền tảng hiến định của Luật KBCB 2023.",
+      "c": "Hiến pháp 2013, Điều 38",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 25,
+      "b": 2,
+      "q": "Trong vụ việc dân sự, ai có nghĩa vụ chứng minh?",
+      "a": "Đương sự có yêu cầu phải chứng minh yêu cầu của mình.",
+      "e": "Nguyên tắc \"ai yêu cầu thì người đó chứng minh\": người bệnh khởi kiện đòi bồi thường phải đưa ra chứng cứ về thiệt hại, hành vi có lỗi và quan hệ nhân quả. Bên bị yêu cầu (bệnh viện, người hành nghề) phản đối thì cũng phải chứng minh sự phản đối đó. Vì vậy hồ sơ bệnh án, phiếu chăm sóc là chứng cứ để cơ sở chứng minh mình đã làm đúng.",
+      "c": "BLTTDS 2015, Điều 6, 91",
+      "k": [
+        "Đương sự có yêu cầu"
+      ]
+    },
+    {
+      "n": 26,
+      "b": 2,
+      "q": "Nguyên tắc suy đoán vô tội nói gì?",
+      "a": "Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực.",
+      "e": "Suy đoán vô tội bảo vệ người bị buộc tội khỏi việc bị đối xử như người có tội trước khi có bản án. Khi không đủ và không thể làm sáng tỏ căn cứ để buộc tội, phải kết luận người đó không có tội. Với người hành nghề, đây là lý do Luật KBCB 2023 (Điều 7) cấm đăng tải thông tin quy kết lỗi khi chưa có kết luận của cơ quan có thẩm quyền.",
+      "c": "BLTTHS 2015, Điều 13",
+      "k": [
+        "không có tội",
+        "bản án kết tội",
+        "đã có hiệu lực"
+      ]
+    },
+    {
+      "n": 27,
+      "b": 2,
+      "q": "Trong vụ án hình sự, người bị buộc tội có phải chứng minh mình vô tội không?",
+      "a": "Không. Trách nhiệm chứng minh thuộc cơ quan tiến hành tố tụng.",
+      "e": "Trong tố tụng hình sự, trách nhiệm chứng minh tội phạm thuộc cơ quan điều tra, viện kiểm sát, tòa án. Người bị buộc tội có quyền đưa ra chứng cứ, nhưng không bắt buộc phải chứng minh mình vô tội. Đây là khác biệt cơ bản so với tố tụng dân sự.",
+      "c": "BLTTHS 2015, Điều 15",
+      "k": [
+        "Không",
+        "cơ quan tiến hành tố tụng"
+      ]
+    },
+    {
+      "n": 28,
+      "b": 2,
+      "q": "Chứng cứ là gì?",
+      "a": "Những gì có thật, được thu thập theo trình tự, thủ tục luật định, dùng làm căn cứ xác định tình tiết khách quan của vụ việc.",
+      "e": "Chứng cứ phải đạt ba thuộc tính: khách quan (có thật), liên quan (giúp làm rõ vụ việc) và hợp pháp (thu thập đúng thủ tục). Nguồn chứng cứ gồm tài liệu (hồ sơ bệnh án, phiếu chăm sóc), dữ liệu điện tử (nhật ký hệ thống, camera), vật chứng, lời khai, kết luận giám định. Ghi chép bị sửa đè, tẩy xóa có thể mất giá trị chứng cứ.",
+      "c": "BLTTDS 2015, Điều 93; BLTTHS 2015, Điều 86",
+      "k": [
+        "có thật",
+        "trình tự, thủ tục luật định",
+        "tình tiết khách quan"
+      ]
+    },
+    {
+      "n": 29,
+      "b": 2,
+      "q": "Sắp xếp theo độ tin cậy tăng dần: ghi chép đúng lúc, lời kể sau sự việc, nhật ký truy vết của hệ thống.",
+      "a": "Lời kể sau sự việc < ghi chép đúng lúc < nhật ký truy vết.",
+      "e": "Lời kể sau sự việc dễ bị ảnh hưởng bởi trí nhớ và lợi ích của người kể. Ghi chép đúng lúc phản ánh trực tiếp sự việc tại thời điểm xảy ra. Nhật ký truy vết do hệ thống tự ghi, cho biết ai, lúc nào đã xem, tạo hoặc sửa dữ liệu, nên rất khó làm sai lệch. Trên bệnh án điện tử, mọi chỉnh sửa đều để lại dấu vết.",
+      "c": "Bài 2",
+      "k": [
+        "nhật ký truy vết"
+      ]
+    },
+    {
+      "n": 30,
+      "b": 2,
+      "q": "Khi cần ghi bổ sung vào hồ sơ sau sự việc, điều dưỡng phải làm gì?",
+      "a": "Ghi rõ là ghi bổ sung, thời điểm ghi và người ghi; không sửa đè nội dung cũ.",
+      "e": "Ghi bổ sung là hợp lệ nếu minh bạch: ghi rõ \"ghi bổ sung\", thời điểm ghi thực tế, người ghi và lý do nếu cần. Không được viết đè, tẩy xóa hoặc ghi lùi giờ để giả như ghi đúng lúc. Sửa chữa, tẩy xóa hồ sơ bệnh án nhằm làm sai lệch thông tin là hành vi bị nghiêm cấm.",
+      "c": "Bài 2; Luật KBCB 2023, Điều 7",
+      "k": [
+        "ghi bổ sung",
+        "thời điểm ghi",
+        "người ghi",
+        "không sửa đè"
+      ]
+    },
+    {
+      "n": 31,
+      "b": 2,
+      "q": "Ba thành phần của \"lỗi\" trong thực hành chuyên môn là gì?",
+      "a": "Có chuẩn mực bắt buộc; có hành vi lệch chuẩn; sự lệch chuẩn quy được cho người thực hiện.",
+      "e": "Chuẩn mực điều dưỡng lấy từ luật, thông tư, quy trình bệnh viện, phác đồ và thực hành tốt được thừa nhận. Hành vi lệch chuẩn là làm khác hoặc không làm điều chuẩn mực yêu cầu. \"Quy được cho người thực hiện\" nghĩa là người đó có điều kiện để làm đúng; nếu thiếu thuốc, thiếu người hoặc hệ thống lỗi thì trách nhiệm có thể thuộc về hệ thống.",
+      "c": "Bài 2",
+      "k": [
+        "chuẩn mực bắt buộc",
+        "hành vi lệch chuẩn",
+        "quy được cho người thực hiện"
+      ]
+    },
+    {
+      "n": 32,
+      "b": 2,
+      "q": "Khi nào \"không hành động\" bị coi là hành vi?",
+      "a": "Khi người đó có nghĩa vụ phải làm, có khả năng làm mà không làm, và việc đó gây ra hoặc góp phần gây ra thiệt hại.",
+      "e": "Khung phân tích năm câu hỏi: (1) có nghĩa vụ phải hành động không (do luật, quy trình, phân công); (2) có khả năng hành động không; (3) đã không làm gì; (4) có thiệt hại không; (5) việc không làm có gây ra hoặc góp phần gây ra thiệt hại không. Ví dụ điều dưỡng được phân công theo dõi mà không phản hồi chuông báo động của máy theo dõi.",
+      "c": "BLHS 2015, Điều 132; lý luận",
+      "k": [
+        "nghĩa vụ phải làm",
+        "có khả năng làm",
+        "gây ra hoặc góp phần gây ra thiệt hại"
+      ]
+    },
+    {
+      "n": 33,
+      "b": 2,
+      "q": "Điều nào của Bộ luật Hình sự quy định tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng?",
+      "a": "Điều 132.",
+      "e": "Tội này áp dụng với người thấy người khác đang trong tình trạng nguy hiểm đến tính mạng, có điều kiện mà không cứu giúp, dẫn đến người đó chết. Khung hình phạt nặng hơn khi người không cứu giúp là người có nghĩa vụ phải cứu giúp. Người hành nghề y có nghĩa vụ cấp cứu, vì vậy được xếp vào nhóm có nghĩa vụ này.",
+      "c": "BLHS 2015, Điều 132",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 34,
+      "b": 2,
+      "q": "Điều nào của Bộ luật Hình sự quy định tội vi phạm quy định về khám bệnh, chữa bệnh?",
+      "a": "Điều 315.",
+      "e": "Điều 315 quy định tội vi phạm quy định về khám bệnh, chữa bệnh, sản xuất, pha chế, cấp phát thuốc, bán thuốc hoặc dịch vụ y tế khác, khi gây thiệt hại về tính mạng hoặc sức khỏe ở mức luật định. Điều dưỡng có thể là chủ thể của tội này, ví dụ khi vi phạm quy định cấp phát thuốc gây hậu quả nghiêm trọng.",
+      "c": "BLHS 2015, Điều 315",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 35,
+      "b": 2,
+      "q": "Điều dưỡng gây thiệt hại khi đang làm nhiệm vụ: ai bồi thường trước cho người bệnh?",
+      "a": "Cơ sở (pháp nhân, người sử dụng lao động) bồi thường trước, sau đó có quyền yêu cầu người có lỗi hoàn trả.",
+      "e": "Đây là trách nhiệm thay thế: người bệnh được bảo đảm quyền đòi bồi thường từ cơ sở, không phụ thuộc vào khả năng tài chính của cá nhân. Sau khi bồi thường, cơ sở có quyền yêu cầu người làm công có lỗi hoàn trả một khoản tiền theo quy định. Luật KBCB 2023 (Điều 102, 103) cũng quy định trách nhiệm bồi thường của cơ sở và bảo hiểm trách nhiệm nghề nghiệp.",
+      "c": "BLDS 2015, Điều 597, 600",
+      "k": [
+        "Cơ sở",
+        "bồi thường trước",
+        "hoàn trả"
+      ]
+    },
+    {
+      "n": 36,
+      "b": 2,
+      "q": "Bệnh viện công có phải chịu trách nhiệm hình sự với tư cách pháp nhân không?",
+      "a": "Không. Chỉ pháp nhân thương mại chịu trách nhiệm hình sự với một số tội; bệnh viện công là đơn vị sự nghiệp, không phải pháp nhân thương mại.",
+      "e": "Bộ luật Hình sự chỉ cho phép truy cứu trách nhiệm hình sự với pháp nhân thương mại về một số tội được liệt kê. Bệnh viện công là đơn vị sự nghiệp công lập, không phải pháp nhân thương mại. Trách nhiệm hình sự vì vậy, về nguyên tắc, là trách nhiệm của cá nhân có hành vi phạm tội; bệnh viện vẫn có thể phải chịu trách nhiệm dân sự (bồi thường).",
+      "c": "BLHS 2015, Điều 74–76",
+      "k": [
+        "Không",
+        "pháp nhân thương mại",
+        "đơn vị sự nghiệp"
+      ]
+    },
+    {
+      "n": 37,
+      "b": 2,
+      "q": "Sự kiện bất khả kháng là gì?",
+      "a": "Sự kiện xảy ra khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép.",
+      "e": "Bất khả kháng có ba điều kiện đồng thời: khách quan, không lường trước được, không khắc phục được dù đã cố gắng hết sức. Ví dụ thiên tai làm mất điện kéo dài khi máy phát dự phòng đã hỏng vì ngập. Luật KBCB 2023, Điều 100 khoản 2 coi trường hợp bất khả kháng là không có sai sót chuyên môn kỹ thuật.",
+      "c": "BLDS 2015, Điều 156 khoản 1",
+      "k": [
+        "khách quan",
+        "không thể lường trước",
+        "không thể khắc phục"
+      ]
+    },
+    {
+      "n": 38,
+      "b": 2,
+      "q": "Người chưa thành niên là người bao nhiêu tuổi?",
+      "a": "Chưa đủ 18 tuổi.",
+      "e": "Người chưa thành niên chưa có năng lực hành vi dân sự đầy đủ. Khi khám, chữa bệnh, việc đồng ý thường do người đại diện theo pháp luật (cha, mẹ hoặc người giám hộ) thực hiện. Điều dưỡng vẫn nên giải thích phù hợp lứa tuổi và lắng nghe ý kiến của trẻ.",
+      "c": "BLDS 2015, Điều 21 khoản 1",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 39,
+      "b": 2,
+      "q": "Tại một thời điểm, người bệnh có thể có mấy người đại diện?",
+      "a": "Một người.",
+      "e": "Quy định một người đại diện tại một thời điểm giúp tránh xung đột khi nhiều người nhà đưa ra ý kiến khác nhau. Điều dưỡng cần xác định rõ ai là người đại diện, ghi vào hồ sơ và trao đổi thông tin, lấy đồng ý với đúng người đó.",
+      "c": "Luật KBCB 2023, Điều 8 khoản 1",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 40,
+      "b": 2,
+      "q": "Người bệnh không tự quyết được và không có văn bản thể hiện nguyện vọng: ai quyết định thay?",
+      "a": "Người đại diện; nếu không có người đại diện thì người chịu trách nhiệm chuyên môn hoặc người trực lãnh đạo của cơ sở.",
+      "e": "Thứ tự áp dụng: (1) văn bản thể hiện nguyện vọng người bệnh lập trước đó (nếu hợp pháp); (2) người đại diện; (3) nếu không có người đại diện thì người chịu trách nhiệm chuyên môn hoặc người trực lãnh đạo của cơ sở quyết định. Trường hợp cấp cứu khẩn cấp mà chưa có ý kiến người đại diện, người phụ trách chuyên môn hoặc trực lãnh đạo quyết định (Điều 61).",
+      "c": "Luật KBCB 2023, Điều 15",
+      "k": [
+        "Người đại diện",
+        "người chịu trách nhiệm chuyên môn",
+        "người trực lãnh đạo"
+      ]
+    },
+    {
+      "n": 41,
+      "b": 2,
+      "q": "Điều kiện để người bệnh từ chối điều trị hoặc rời cơ sở trái chỉ định là gì?",
+      "a": "Được người hành nghề tư vấn và cam kết tự chịu trách nhiệm bằng văn bản; không áp dụng với trường hợp bắt buộc chữa bệnh.",
+      "e": "Người bệnh có năng lực được quyền từ chối, kể cả khi lựa chọn đó có hại cho họ. Điều dưỡng cần: kiểm tra người bệnh hiểu rõ nguy cơ; báo bác sĩ để tư vấn; ghi lại nội dung tư vấn và cam kết; hướng dẫn dấu hiệu cần quay lại. Trường hợp bắt buộc chữa bệnh (ví dụ bệnh truyền nhiễm nhóm A) không áp dụng quyền từ chối.",
+      "c": "Luật KBCB 2023, Điều 13; Điều 82",
+      "k": [
+        "tư vấn",
+        "cam kết",
+        "bằng văn bản",
+        "bắt buộc chữa bệnh"
+      ]
+    },
+    {
+      "n": 42,
+      "b": 2,
+      "q": "Khi lấy đồng ý điều trị với người bệnh không nói tiếng Việt, có nên nhờ trẻ em trong gia đình phiên dịch không?",
+      "a": "Không. Không dùng trẻ em hoặc người nhà chưa qua đào tạo làm phiên dịch khi lấy đồng ý.",
+      "e": "Trẻ em hoặc người nhà không được đào tạo có thể dịch sai thuật ngữ, bỏ bớt thông tin nhạy cảm hoặc bị ảnh hưởng bởi quan hệ gia đình, làm đồng ý không còn \"sau khi được thông tin đầy đủ\". Nên dùng phiên dịch chuyên nghiệp hoặc nhân viên được đào tạo, và ghi rõ người phiên dịch vào hồ sơ.",
+      "c": "Bài 2",
+      "k": [
+        "Không",
+        "trẻ em",
+        "người nhà chưa qua đào tạo"
+      ]
+    },
+    {
+      "n": 43,
+      "b": 2,
+      "q": "Dữ liệu sức khỏe thuộc loại dữ liệu cá nhân nào?",
+      "a": "Dữ liệu cá nhân nhạy cảm (danh mục có \"tình trạng sức khỏe\").",
+      "e": "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026) và Nghị định 356/2025/NĐ-CP xếp thông tin về tình trạng sức khỏe vào dữ liệu nhạy cảm, đòi hỏi mức bảo vệ cao hơn. Thông tin trong hồ sơ bệnh án đồng thời được Luật KBCB 2023 (Điều 10, 69) bảo vệ. Chỉ được tiết lộ khi người bệnh đồng ý hoặc trong trường hợp luật cho phép.",
+      "c": "Luật BVDLCN 91/2025/QH15, Điều 2 khoản 3; NĐ 356/2025/NĐ-CP, Điều 4",
+      "k": [
+        "Dữ liệu cá nhân nhạy cảm",
+        "tình trạng sức khỏe"
+      ]
+    },
+    {
+      "n": 44,
+      "b": 2,
+      "q": "Kể ba tình huống hằng ngày dễ làm lộ thông tin người bệnh.",
+      "a": "Bàn giao ở hành lang; chụp màn hình hoặc gửi ảnh vào nhóm chat; để màn hình máy tính mở khi rời đi.",
+      "e": "Rò rỉ thông tin thường xảy ra trong việc nhỏ hằng ngày, không phải do cố ý. Cách phòng: bàn giao ở nơi kín đáo; không chụp ảnh người bệnh, hồ sơ bằng điện thoại cá nhân; không gửi thông tin định danh vào nhóm chat; khóa màn hình khi rời máy; không dùng chung tài khoản.",
+      "c": "Bài 2",
+      "k": [
+        "Bàn giao ở hành lang",
+        "nhóm chat",
+        "màn hình máy tính mở"
+      ]
+    },
+    {
+      "n": 45,
+      "b": 2,
+      "q": "Điều dưỡng thấy y lệnh có vẻ sai: các bước xử lý?",
+      "a": "Dừng lại, đối chiếu, hỏi lại người ra y lệnh; nếu chưa rõ báo người phụ trách; ghi lại sự việc.",
+      "e": "Điều dưỡng không thực hiện máy móc một y lệnh có dấu hiệu sai (quá liều, sai đường dùng, tương tác nguy hiểm, dị ứng đã biết). Thông tư 23/2011 (Điều 6) yêu cầu báo lại bác sĩ khi phát hiện y lệnh bất thường. Ghi lại thời điểm, người được báo và kết quả là chứng cứ bảo vệ điều dưỡng.",
+      "c": "Bài 2; TT 23/2011/TT-BYT, Điều 6",
+      "k": [
+        "Dừng lại",
+        "hỏi lại người ra y lệnh",
+        "báo người phụ trách",
+        "ghi lại"
+      ]
+    },
+    {
+      "n": 46,
+      "b": 2,
+      "q": "Theo văn hóa công bằng, ba loại hành vi được xử lý khác nhau thế nào?",
+      "a": "Lỗi con người: hỗ trợ, sửa hệ thống. Hành vi có nguy cơ: huấn luyện. Hành vi liều lĩnh: xử lý kỷ luật.",
+      "e": "Văn hóa công bằng không phải \"không đổ lỗi\": nó phân biệt hành vi để xử lý tương xứng. Lỗi con người (nhầm lẫn ngoài ý muốn) cần được hỗ trợ và sửa hệ thống. Hành vi có nguy cơ (đi tắt thành thói quen) cần huấn luyện, nhắc nhở. Hành vi liều lĩnh (cố ý bỏ qua nguy cơ lớn) mới bị xử lý kỷ luật.",
+      "c": "Marx D (2001)",
+      "k": [
+        "Lỗi con người",
+        "sửa hệ thống",
+        "Hành vi có nguy cơ",
+        "huấn luyện",
+        "Hành vi liều lĩnh",
+        "xử lý kỷ luật"
+      ]
+    },
+    {
+      "n": 47,
+      "b": 2,
+      "q": "Ghi phiếu thuốc là \"đã cho\" trước khi thực sự cho thuốc thuộc loại hành vi nào trong văn hóa công bằng?",
+      "a": "Hành vi có nguy cơ.",
+      "e": "Đây là lối đi tắt thường gặp, người làm không nhận ra rủi ro: nếu sau đó không cho được thuốc (người bệnh đi làm xét nghiệm, từ chối), hồ sơ sẽ ghi sai, người khác có thể không cho liều bổ sung hoặc cho trùng liều. Cách xử lý là huấn luyện và sửa quy trình, không phải trừng phạt nặng như hành vi liều lĩnh.",
+      "c": "Văn hóa công bằng; Bài 2",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 48,
+      "b": 2,
+      "q": "Tham nhũng là gì?",
+      "a": "Hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi.",
+      "e": "Ba yếu tố: người có chức vụ, quyền hạn; lợi dụng chức vụ, quyền hạn đó; vì vụ lợi. Viên chức y tế, kể cả điều dưỡng trưởng hoặc người được giao nhiệm vụ, có thể là chủ thể. Ví dụ nhận tiền để ưu tiên xếp giường, ưu tiên làm thủ thuật trái quy định.",
+      "c": "Luật PCTN 2018, Điều 3 khoản 1",
+      "k": [
+        "chức vụ, quyền hạn",
+        "lợi dụng",
+        "vụ lợi"
+      ]
+    },
+    {
+      "n": 49,
+      "b": 2,
+      "q": "Người có chức vụ được tặng quà liên quan đến công việc mình đang giải quyết thì phải làm gì?",
+      "a": "Từ chối nhận; nếu không từ chối được thì báo cáo và nộp lại theo quy định.",
+      "e": "Luật PCTN 2018, Điều 22 cấm nhận quà, trực tiếp hoặc gián tiếp, từ người có liên quan đến công việc mình giải quyết. Nếu không từ chối được, phải báo cáo thủ trưởng và nộp lại để xử lý theo Nghị định 59/2019/NĐ-CP. Có thể tự hỏi: món quà có gắn với việc chăm sóc tôi đang làm không, tôi có nhận nếu lãnh đạo đang nhìn không, nó có làm tôi đối xử khác với người bệnh khác không.",
+      "c": "Luật PCTN 2018, Điều 22; NĐ 59/2019/NĐ-CP",
+      "k": [
+        "Từ chối nhận",
+        "báo cáo",
+        "nộp lại"
+      ]
+    },
+    {
+      "n": 50,
+      "b": 2,
+      "q": "Xung đột lợi ích là gì?",
+      "a": "Tình huống mà lợi ích của người có chức vụ hoặc người thân thích tác động hoặc sẽ tác động không đúng đến việc thực hiện nhiệm vụ.",
+      "e": "Xung đột lợi ích chưa phải là tham nhũng, nhưng là nguy cơ dẫn tới tham nhũng. Ví dụ điều dưỡng giới thiệu người bệnh mua thiết bị của cửa hàng người thân. Khi biết nhiệm vụ của mình có xung đột lợi ích, người có chức vụ phải báo cáo người có thẩm quyền để được xem xét điều chuyển hoặc giám sát.",
+      "c": "Luật PCTN 2018, Điều 3 khoản 8",
+      "k": [
+        "lợi ích",
+        "người thân thích",
+        "tác động không đúng"
+      ]
+    },
+    {
+      "n": 51,
+      "b": 4,
+      "q": "Luật Khám bệnh, chữa bệnh 2023 có số hiệu và ngày hiệu lực nào?",
+      "a": "Luật số 15/2023/QH15, hiệu lực từ 01/01/2024.",
+      "e": "Luật được Quốc hội thông qua ngày 09/01/2023, thay thế Luật Khám bệnh, chữa bệnh số 40/2009/QH12. Đến năm 2026 Luật đã được sửa nhỏ qua một số luật khác; văn bản hợp nhất là 26/VBHN-VPQH (26/02/2026).",
+      "c": "Luật KBCB 2023",
+      "k": [
+        "15/2023/QH15",
+        "01/01/2024"
+      ]
+    },
+    {
+      "n": 52,
+      "b": 4,
+      "q": "Luật KBCB 2023 có bao nhiêu chương, bao nhiêu điều?",
+      "a": "12 chương, 121 điều.",
+      "e": "Luật cũ (Luật 40/2009) có 9 chương, 91 điều. Luật mới bổ sung nhiều nội dung: giấy phép có thời hạn, kiểm tra đánh giá năng lực, ba cấp chuyên môn kỹ thuật, bệnh án điện tử, khám từ xa, y học gia đình, tiêu chuẩn chất lượng cơ bản.",
+      "c": "Luật KBCB 2023",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 53,
+      "b": 4,
+      "q": "Nghị định nào quy định chi tiết Luật KBCB 2023?",
+      "a": "Nghị định 96/2023/NĐ-CP.",
+      "e": "Nghị định 96/2023/NĐ-CP quy định chi tiết các nội dung như thực hành trước khi cấp giấy phép, hồ sơ cấp giấy phép, xếp cấp chuyên môn kỹ thuật. Các nội dung chuyên môn khác được giao cho Bộ trưởng Bộ Y tế quy định bằng thông tư, quan trọng nhất là Thông tư 32/2023/TT-BYT.",
+      "c": "NĐ 96/2023/NĐ-CP",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 54,
+      "b": 4,
+      "q": "Theo Luật KBCB 2023, người từ bao nhiêu tuổi được ưu tiên khám, chữa bệnh?",
+      "a": "Từ đủ 75 tuổi (luật cũ là 80 tuổi).",
+      "e": "Luật cũ quy định người từ đủ 80 tuổi; Luật 2023 hạ xuống đủ 75 tuổi. Việc ưu tiên phải phù hợp với đặc thù của cơ sở, nhưng không được làm chậm trường hợp cấp cứu.",
+      "c": "Luật KBCB 2023, Điều 3 khoản 2",
+      "k": [
+        "đủ 75 tuổi"
+      ]
+    },
+    {
+      "n": 55,
+      "b": 4,
+      "q": "Kể các nhóm người bệnh được ưu tiên khám, chữa bệnh.",
+      "a": "Cấp cứu; trẻ em dưới 6 tuổi; phụ nữ có thai; người khuyết tật nặng, đặc biệt nặng; người từ đủ 75 tuổi; người có công.",
+      "e": "Thứ tự ưu tiên giúp bảo đảm công bằng theo nhu cầu, không theo quan hệ hay khả năng chi trả. Cấp cứu luôn được ưu tiên trước. Điều dưỡng tiếp đón cần nắm rõ các nhóm này để sắp xếp đúng.",
+      "c": "Luật KBCB 2023, Điều 3 khoản 2",
+      "k": [
+        "Cấp cứu",
+        "dưới 6 tuổi",
+        "phụ nữ có thai",
+        "khuyết tật nặng",
+        "đủ 75 tuổi",
+        "người có công"
+      ]
+    },
+    {
+      "n": 56,
+      "b": 4,
+      "q": "Điều nào của Luật KBCB 2023 liệt kê các hành vi bị nghiêm cấm?",
+      "a": "Điều 7.",
+      "e": "Điều 7 liệt kê các hành vi bị nghiêm cấm đối với người hành nghề, người bệnh, cơ sở và các tổ chức, cá nhân khác. Vi phạm có thể bị xử phạt hành chính, kỷ luật hoặc truy cứu trách nhiệm hình sự tùy mức độ.",
+      "c": "Luật KBCB 2023, Điều 7",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 57,
+      "b": 4,
+      "q": "Kể ba hành vi bị nghiêm cấm theo Điều 7 Luật KBCB 2023 liên quan trực tiếp đến điều dưỡng.",
+      "a": "Từ chối hoặc cố ý chậm cấp cứu; sửa chữa, tẩy xóa hồ sơ bệnh án; dùng rượu bia, ma túy khi hành nghề.",
+      "e": "Các hành vi khác trong Điều 7 còn gồm: hành nghề không có giấy phép hoặc ngoài phạm vi; xâm phạm thân thể, sức khỏe, danh dự người hành nghề; đăng tải thông tin quy kết lỗi khi chưa có kết luận. Điều dưỡng cũng cần lưu ý cấm lợi dụng hành nghề để trục lợi.",
+      "c": "Luật KBCB 2023, Điều 7",
+      "k": [
+        "chậm cấp cứu",
+        "tẩy xóa hồ sơ bệnh án",
+        "rượu bia, ma túy"
+      ]
+    },
+    {
+      "n": 58,
+      "b": 4,
+      "q": "Quyền và nghĩa vụ của người bệnh nằm ở chương nào và các điều nào?",
+      "a": "Chương II: quyền tại Điều 9–15, nghĩa vụ tại Điều 16–18; người đại diện tại Điều 8.",
+      "e": "Quyền chính của người bệnh: được khám, chữa bệnh (Điều 9); được tôn trọng danh dự, giữ bí mật (Điều 10); lựa chọn (Điều 11); được thông tin về hồ sơ và chi phí (Điều 12); từ chối, rời cơ sở (Điều 13); kiến nghị, bồi thường (Điều 14). Nghĩa vụ: tôn trọng người hành nghề (Điều 16), chấp hành quy định (Điều 17), chi trả chi phí (Điều 18).",
+      "c": "Luật KBCB 2023, Chương II",
+      "k": [
+        "Chương II",
+        "Điều 9–15",
+        "Điều 16–18",
+        "Điều 8"
+      ]
+    },
+    {
+      "n": 59,
+      "b": 4,
+      "q": "Thời gian thực hành trước khi cấp giấy phép của điều dưỡng là bao lâu?",
+      "a": "6 tháng (5 tháng khám, chữa bệnh và 1 tháng hồi sức cấp cứu); luật cũ là 9 tháng.",
+      "e": "Luật cũ yêu cầu 9 tháng. Nội dung thực hành gồm 5 tháng khám bệnh, chữa bệnh và 1 tháng hồi sức cấp cứu, tại cơ sở phù hợp, có người hướng dẫn. Trước khi có giấy phép, người thực hành chỉ được chăm sóc người bệnh dưới sự giám sát của người hành nghề (Điều 19).",
+      "c": "Luật KBCB 2023, Điều 23; NĐ 96/2023, Điều 3",
+      "k": [
+        "6 tháng",
+        "5 tháng",
+        "1 tháng hồi sức cấp cứu"
+      ]
+    },
+    {
+      "n": 60,
+      "b": 4,
+      "q": "Người hướng dẫn thực hành cần điều kiện gì và hướng dẫn tối đa bao nhiêu người cùng lúc?",
+      "a": "Có giấy phép, hành nghề liên tục ít nhất 3 năm; tối đa 5 người cùng lúc.",
+      "e": "Quy định này nhằm bảo đảm chất lượng hướng dẫn: người hướng dẫn phải đủ kinh nghiệm và không phụ trách quá nhiều người. Cơ sở thực hành xác nhận quá trình thực hành để người thực hành làm hồ sơ cấp giấy phép.",
+      "c": "NĐ 96/2023/NĐ-CP, Điều 3",
+      "k": [
+        "ít nhất 3 năm",
+        "tối đa 5 người"
+      ]
+    },
+    {
+      "n": 61,
+      "b": 4,
+      "q": "Cơ quan nào chủ trì kỳ kiểm tra đánh giá năng lực hành nghề?",
+      "a": "Hội đồng Y khoa Quốc gia.",
+      "e": "Kiểm tra đánh giá năng lực là bước mới so với luật cũ, nhằm bảo đảm người được cấp giấy phép đạt chuẩn năng lực tối thiểu thống nhất toàn quốc, không chỉ dựa vào văn bằng.",
+      "c": "Luật KBCB 2023, Điều 24, 25",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 62,
+      "b": 4,
+      "q": "Từ năm nào điều dưỡng phải qua kỳ kiểm tra đánh giá năng lực trước khi cấp giấy phép?",
+      "a": "Từ 01/01/2028.",
+      "e": "Lộ trình áp dụng khác nhau theo chức danh; với điều dưỡng, hộ sinh, y sỹ là từ 01/01/2028 (mốc tính theo ngày nộp hồ sơ đề nghị cấp giấy phép). Đến 11/2026 chưa có văn bản quy định riêng về kỳ kiểm tra cho điều dưỡng, cần theo dõi.",
+      "c": "Luật KBCB 2023, Điều 120",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 63,
+      "b": 4,
+      "q": "Giấy phép hành nghề theo Luật KBCB 2023 có thời hạn bao lâu và phạm vi giá trị thế nào?",
+      "a": "05 năm, có giá trị trên toàn quốc; mỗi người chỉ có một giấy phép.",
+      "e": "Luật cũ cấp chứng chỉ hành nghề không thời hạn. Chứng chỉ cấp trước năm 2024 tiếp tục được dùng như giấy phép và được chuyển đổi khi gia hạn theo lộ trình của Nghị định 96/2023. Giấy phép có thời hạn buộc người hành nghề duy trì năng lực trong suốt quá trình làm nghề.",
+      "c": "Luật KBCB 2023, Điều 27",
+      "k": [
+        "05 năm",
+        "toàn quốc",
+        "một giấy phép"
+      ]
+    },
+    {
+      "n": 64,
+      "b": 4,
+      "q": "Để gia hạn giấy phép, điều dưỡng cần tối thiểu bao nhiêu giờ cập nhật kiến thức y khoa liên tục?",
+      "a": "120 giờ tín chỉ trong 5 năm liên tục.",
+      "e": "Trung bình khoảng 24 giờ mỗi năm. Hình thức được tính gồm: tham gia khóa học, hội thảo; biên soạn tài liệu; nghiên cứu khoa học, giảng dạy; tự học, hội chẩn theo quy định (Thông tư 32/2023, Điều 4–7). Điều dưỡng cần lưu giữ mọi chứng nhận trong suốt chu kỳ 5 năm.",
+      "c": "TT 32/2023/TT-BYT, Điều 3",
+      "k": [
+        "120 giờ tín chỉ",
+        "5 năm"
+      ]
+    },
+    {
+      "n": 65,
+      "b": 4,
+      "q": "Phải nộp hồ sơ gia hạn giấy phép hành nghề trước khi hết hạn ít nhất bao nhiêu ngày?",
+      "a": "60 ngày.",
+      "e": "Nộp sớm giúp tránh gián đoạn hành nghề. Nếu đã nộp đúng hạn mà đến ngày hết hạn cơ quan có thẩm quyền chưa trả lời bằng văn bản, giấy phép vẫn còn giá trị. Không gia hạn thì phải dừng hành nghề khi giấy phép hết hạn.",
+      "c": "Luật KBCB 2023, Điều 32",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 66,
+      "b": 4,
+      "q": "Phạm vi hành nghề của điều dưỡng được quy định ở đâu?",
+      "a": "Phụ lục XII Thông tư 32/2023/TT-BYT, được Thông tư 25/2026/TT-BYT sửa đổi.",
+      "e": "Phụ lục XII liệt kê kỹ thuật điều dưỡng được làm, với ký hiệu: \"+\" (mọi trình độ được thực hiện), không đánh dấu (mọi trình độ thực hiện và/hoặc được chỉ định thực hiện) và \"*\" (cần điều kiện thêm). Thông tư 25/2026 sửa phụ lục này từ 01/7/2026. Làm ngoài phạm vi là vi phạm và có thể bị xử phạt.",
+      "c": "TT 32/2023/TT-BYT; TT 25/2026/TT-BYT",
+      "k": [
+        "Phụ lục XII",
+        "Thông tư 32/2023/TT-BYT",
+        "Thông tư 25/2026/TT-BYT"
+      ]
+    },
+    {
+      "n": 67,
+      "b": 4,
+      "q": "Trong Phụ lục XII, kỹ thuật đánh dấu \"*\" được điều dưỡng thực hiện đến hết 2029 khi nào?",
+      "a": "Khi người phụ trách chuyên môn quyết định bằng văn bản.",
+      "e": "Từ 01/01/2030, kỹ thuật \"*\" chỉ được thực hiện khi điều dưỡng có văn bằng chuyên khoa phù hợp, hoặc trình độ đại học trở lên và được đào tạo bổ sung kỹ thuật đó. Đến lúc đó, quyết định phân công bằng văn bản của người phụ trách chuyên môn là căn cứ pháp lý của điều dưỡng; không có văn bản thì không nên thực hiện.",
+      "c": "TT 32/2023/TT-BYT, Phụ lục XII; TT 25/2026/TT-BYT",
+      "k": [
+        "người phụ trách chuyên môn",
+        "bằng văn bản"
+      ]
+    },
+    {
+      "n": 68,
+      "b": 4,
+      "q": "Điều nào của Luật KBCB 2023 quy định quyền từ chối khám, chữa bệnh của người hành nghề, có mấy trường hợp?",
+      "a": "Điều 40, có 5 trường hợp.",
+      "e": "Năm trường hợp: (1) vượt khả năng hoặc ngoài phạm vi hành nghề; (2) yêu cầu trái pháp luật hoặc đạo đức nghề nghiệp; (3) người bệnh, thân nhân xâm phạm thân thể, sức khỏe, tính mạng người hành nghề (trừ người bệnh tâm thần, mất nhận thức); (4) người bệnh yêu cầu phương pháp trái quy định chuyên môn; (5) không chấp hành chỉ định sau khi được tư vấn, gây nguy hại.",
+      "c": "Luật KBCB 2023, Điều 40",
+      "k": [
+        "Điều 40",
+        "5 trường hợp"
+      ]
+    },
+    {
+      "n": 69,
+      "b": 4,
+      "q": "Người hành nghề từ chối vì vượt khả năng hoặc ngoài phạm vi thì vẫn phải làm gì?",
+      "a": "Giới thiệu, chuyển người bệnh và sơ cứu, cấp cứu đến khi người bệnh được tiếp nhận.",
+      "e": "Quyền từ chối không bao giờ được hiểu là bỏ mặc người bệnh. Ngay cả khi không đủ khả năng, người hành nghề vẫn phải sơ cứu, cấp cứu và tổ chức chuyển người bệnh. Từ chối hoặc cố ý chậm cấp cứu là hành vi bị nghiêm cấm (Điều 7).",
+      "c": "Luật KBCB 2023, Điều 40",
+      "k": [
+        "sơ cứu, cấp cứu",
+        "được tiếp nhận"
+      ]
+    },
+    {
+      "n": 70,
+      "b": 4,
+      "q": "Người hành nghề làm đúng quy định mà vẫn xảy ra sự cố y khoa thì có phải chịu trách nhiệm không? Căn cứ?",
+      "a": "Không. Luật KBCB 2023, Điều 42.",
+      "e": "Điều 42 bảo vệ người hành nghề trước việc bị quy trách nhiệm chỉ vì kết cục xấu. Muốn được bảo vệ, phải chứng minh đã làm đúng quy định; chứng cứ chủ yếu là hồ sơ bệnh án, phiếu chăm sóc ghi đầy đủ, đúng lúc. Sự cố vẫn phải được báo cáo để phân tích và phòng ngừa.",
+      "c": "Luật KBCB 2023, Điều 42",
+      "k": [
+        "Không",
+        "Điều 42"
+      ]
+    },
+    {
+      "n": 71,
+      "b": 4,
+      "q": "Khi bị đe dọa tại nơi làm việc, người hành nghề được làm gì theo Điều 43?",
+      "a": "Được tạm rời nơi làm việc và báo ngay người trực lãnh đạo và cơ quan công an.",
+      "e": "Điều 43 quy định quyền được bảo đảm an toàn khi hành nghề. Cơ sở phải có biện pháp an ninh, trật tự (Điều 114). Nghị quyết 261/2025/QH15 (Điều 4) yêu cầu xử lý nghiêm hành vi xâm hại, xúc phạm nhân viên y tế: kỷ luật, xử phạt hoặc truy cứu hình sự, kèm bồi thường và xin lỗi công khai.",
+      "c": "Luật KBCB 2023, Điều 43",
+      "k": [
+        "tạm rời nơi làm việc",
+        "người trực lãnh đạo",
+        "công an"
+      ]
+    },
+    {
+      "n": 72,
+      "b": 4,
+      "q": "Kể ba cấp chuyên môn kỹ thuật của cơ sở khám bệnh, chữa bệnh.",
+      "a": "Cấp ban đầu, cấp cơ bản, cấp chuyên sâu.",
+      "e": "Ba cấp thay cho phân tuyến hành chính (trung ương, tỉnh, huyện, xã) và áp dụng từ 01/01/2025. Cấp ban đầu: chăm sóc ban đầu, khám ngoại trú (trạm y tế xã, phòng khám). Cấp cơ bản: điều trị ngoại trú và nội trú tổng quát. Cấp chuyên sâu: điều trị chuyên sâu, đào tạo, nghiên cứu, chuyển giao kỹ thuật. Mỗi cơ sở chỉ thuộc một cấp.",
+      "c": "Luật KBCB 2023, Điều 104",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 73,
+      "b": 4,
+      "q": "Điều 63 khoản 3 Luật KBCB 2023 yêu cầu đối chiếu những gì ngay trước khi cho người bệnh dùng thuốc?",
+      "a": "Họ tên người bệnh, tên thuốc, dạng thuốc, nồng độ, hàm lượng, liều, cách dùng và thời gian dùng.",
+      "e": "Bốn bước của Điều 63 khoản 3: (a) kiểm tra đơn hoặc phiếu lĩnh; (b) đối chiếu khi nhận thuốc (tên, nồng độ, hàm lượng, hạn dùng, số lượng); (c) đối chiếu trước khi dùng; (d) với người bệnh nội trú: ghi thời gian dùng thuốc, theo dõi và báo cáo phản ứng bất thường. Đây là căn cứ luật cho thực hành \"5 đúng\".",
+      "c": "Luật KBCB 2023, Điều 63 khoản 3 điểm c",
+      "k": [
+        "Họ tên người bệnh",
+        "tên thuốc",
+        "liều",
+        "cách dùng",
+        "thời gian dùng"
+      ]
+    },
+    {
+      "n": 74,
+      "b": 4,
+      "q": "Lần đầu tiên luật ghi nhận \"chẩn đoán điều dưỡng\" tại điều nào?",
+      "a": "Điều 66 (chăm sóc người bệnh).",
+      "e": "Điều 66 lần đầu ghi nhận trong luật rằng chăm sóc người bệnh gồm nhận định nhu cầu, chẩn đoán điều dưỡng, chỉ định can thiệp chăm sóc, phân cấp chăm sóc, can thiệp, hướng dẫn người bệnh và gia đình, theo dõi, đánh giá. Điều này khẳng định vai trò chuyên môn độc lập của điều dưỡng; chi tiết thực hiện theo Thông tư 31/2021/TT-BYT.",
+      "c": "Luật KBCB 2023, Điều 66",
+      "k": [
+        "Điều 66"
+      ]
+    },
+    {
+      "n": 75,
+      "b": 4,
+      "q": "Hồ sơ bệnh án điện tử có giá trị pháp lý như thế nào so với bệnh án giấy?",
+      "a": "Có giá trị pháp lý như hồ sơ bệnh án giấy.",
+      "e": "Bệnh án điện tử được ký bằng chữ ký điện tử, sinh trắc học hoặc hình thức xác thực khác (Thông tư 13/2025), gắn với số định danh cá nhân. Mọi thao tác để lại nhật ký truy vết. Vì vậy điều dưỡng phải dùng tài khoản của chính mình, không đăng nhập hộ, không cho mượn tài khoản.",
+      "c": "Luật KBCB 2023, Điều 69 khoản 1",
+      "k": [
+        "như hồ sơ bệnh án giấy"
+      ]
+    },
+    {
+      "n": 76,
+      "b": 4,
+      "q": "Từ ngày nào bệnh viện không dùng bệnh án giấy?",
+      "a": "Từ 01/01/2027.",
+      "e": "Chỉ thị 04/CT-BYT (2026) yêu cầu hoàn thành bệnh án điện tử có chất lượng trước 31/12/2026. Thông tư 33/2025 quy định thời hạn lưu trữ: hồ sơ nội trú, ngoại trú 10 năm; tâm thần, tai nạn lao động, tai nạn giao thông 20 năm; người bệnh tử vong 30 năm.",
+      "c": "TT 13/2025/TT-BYT; Chỉ thị 04/CT-BYT",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 77,
+      "b": 4,
+      "q": "Điều nào của Luật KBCB 2023 quy định về kiểm soát nhiễm khuẩn?",
+      "a": "Điều 74.",
+      "e": "Điều 74 yêu cầu: giám sát nhiễm khuẩn và tuân thủ; phòng ngừa chuẩn và phòng ngừa theo đường lây; vệ sinh tay; khử khuẩn, tiệt khuẩn dụng cụ; vệ sinh môi trường; phòng ngừa phơi nhiễm. Chi tiết tổ chức theo Thông tư 16/2018/TT-BYT: Hội đồng, khoa và mạng lưới kiểm soát nhiễm khuẩn, mỗi khoa lâm sàng có thành viên mạng lưới.",
+      "c": "Luật KBCB 2023, Điều 74",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 78,
+      "b": 4,
+      "q": "Thế nào là sai sót chuyên môn kỹ thuật và ai xác định?",
+      "a": "Là trường hợp người hành nghề vi phạm trách nhiệm chăm sóc, điều trị hoặc quy định chuyên môn kỹ thuật; do Hội đồng chuyên môn xác định.",
+      "e": "Kết cục xấu không tự nó chứng minh có sai sót. Khi có tranh chấp, Hội đồng chuyên môn được thành lập theo trình tự: tại cơ sở → cơ quan quản lý → Bộ Y tế (kết luận cuối cùng). Hội đồng dựa vào hồ sơ, quy định chuyên môn và ý kiến chuyên gia để kết luận.",
+      "c": "Luật KBCB 2023, Điều 100, 101",
+      "k": [
+        "vi phạm trách nhiệm",
+        "quy định chuyên môn kỹ thuật",
+        "Hội đồng chuyên môn"
+      ]
+    },
+    {
+      "n": 79,
+      "b": 4,
+      "q": "Kể hai trường hợp được coi là không có sai sót chuyên môn kỹ thuật.",
+      "a": "Đã làm đúng quy định mà vẫn xảy ra tai biến; cấp cứu trong điều kiện thiếu phương tiện, thuốc, nhân lực không khắc phục được (còn có bất khả kháng, do người bệnh gây ra…).",
+      "e": "Các trường hợp khác: bệnh chưa có hướng dẫn chẩn đoán, điều trị; bất khả kháng; người bệnh hoặc thân nhân không tuân thủ chỉ định, cung cấp thông tin sai. Trong các trường hợp này, người hành nghề không bị coi là có sai sót chuyên môn kỹ thuật, dù hậu quả có thể xảy ra.",
+      "c": "Luật KBCB 2023, Điều 100 khoản 2",
+      "k": [
+        "Đã làm đúng quy định",
+        "thiếu phương tiện, thuốc, nhân lực",
+        "bất khả kháng"
+      ]
+    },
+    {
+      "n": 80,
+      "b": 4,
+      "q": "Đình chỉ hành nghề có thời hạn bao lâu?",
+      "a": "Từ 01 đến 24 tháng.",
+      "e": "Đình chỉ hành nghề là tạm dừng có thời hạn, áp dụng khi có sai sót chuyên môn kỹ thuật ở mức phải đình chỉ, vi phạm đạo đức nghề nghiệp hoặc không đủ sức khỏe. Nặng hơn là thu hồi giấy phép (Điều 35), ví dụ khi hồ sơ cấp phép giả mạo hoặc không hành nghề 24 tháng liên tục.",
+      "c": "Luật KBCB 2023, Điều 34",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 81,
+      "b": 5,
+      "q": "Theo Luật Dược, thuốc là gì?",
+      "a": "Chế phẩm chứa dược chất hoặc dược liệu dùng cho người để phòng, chẩn đoán, chữa, điều trị, giảm nhẹ bệnh, điều chỉnh chức năng sinh lý cơ thể.",
+      "e": "Định nghĩa bao gồm thuốc hóa dược, thuốc dược liệu, thuốc cổ truyền, vắc xin và sinh phẩm. Luật Dược 105/2016 được Luật 44/2024/QH15 sửa đổi, bổ sung (hiệu lực từ 01/7/2025). Việc sử dụng thuốc trong cơ sở khám, chữa bệnh theo pháp luật về khám bệnh, chữa bệnh.",
+      "c": "Luật Dược 105/2016 (sửa đổi 2024), Điều 2 khoản 2",
+      "k": [
+        "dược chất hoặc dược liệu",
+        "dùng cho người"
+      ]
+    },
+    {
+      "n": 82,
+      "b": 5,
+      "q": "Thông tư nào hướng dẫn sử dụng thuốc trong cơ sở y tế có giường bệnh?",
+      "a": "Thông tư 23/2011/TT-BYT (văn bản hợp nhất 07/VBHN-BYT năm 2018).",
+      "e": "Thông tư 23/2011 quy định quy trình dùng thuốc tại khoa lâm sàng: chỉ định thuốc, lĩnh và cấp phát thuốc, quản lý tủ trực, trách nhiệm của bác sĩ, dược sĩ, điều dưỡng. Thông tư đã được Thông tư 50/2017 sửa một số điều; nên dùng văn bản hợp nhất 07/VBHN-BYT (2018) khi tra cứu.",
+      "c": "TT 23/2011/TT-BYT",
+      "k": [
+        "Thông tư 23/2011/TT-BYT",
+        "07/VBHN-BYT"
+      ]
+    },
+    {
+      "n": 83,
+      "b": 5,
+      "q": "Kể \"năm đúng\" khi cho người bệnh dùng thuốc.",
+      "a": "Đúng người bệnh, đúng thuốc, đúng liều, đúng đường dùng, đúng thời gian.",
+      "e": "Năm đúng là kiểm tra tối thiểu ngay trước khi cho thuốc. Đúng người bệnh: dùng ít nhất hai thông tin nhận dạng (họ tên, năm sinh hoặc mã người bệnh). Đúng thuốc, đúng liều, đúng đường dùng, đúng thời gian theo y lệnh. Nhiều tài liệu bổ sung đúng ghi chép, đúng lý do và quyền từ chối của người bệnh.",
+      "c": "TT 23/2011/TT-BYT, Điều 6 khoản 2",
+      "k": [
+        "Đúng người bệnh",
+        "đúng thuốc",
+        "đúng liều",
+        "đúng đường dùng",
+        "đúng thời gian"
+      ]
+    },
+    {
+      "n": 84,
+      "b": 5,
+      "q": "Theo Thông tư 23/2011, điều dưỡng chịu trách nhiệm gì trong dùng thuốc?",
+      "a": "Cho người bệnh dùng thuốc hoặc hướng dẫn người bệnh dùng thuốc đúng cách, đúng thời gian, đủ liều theo y lệnh.",
+      "e": "Điều dưỡng chịu trách nhiệm ở khâu cuối cùng, ngay trước khi thuốc vào người bệnh, nên là \"hàng rào\" cuối để phát hiện sai sót. Điều dưỡng cũng hướng dẫn người bệnh cách dùng, chứng kiến người bệnh uống thuốc và theo dõi sau khi dùng.",
+      "c": "TT 23/2011/TT-BYT, Điều 2 khoản 2 điểm c",
+      "k": [
+        "Cho người bệnh dùng thuốc",
+        "hướng dẫn",
+        "đúng cách",
+        "đúng thời gian",
+        "đủ liều"
+      ]
+    },
+    {
+      "n": 85,
+      "b": 5,
+      "q": "Khi phát hiện y lệnh bất thường (quá liều, sai đường dùng), điều dưỡng làm gì?",
+      "a": "Chưa thực hiện, báo lại bác sĩ điều trị để xem xét lại y lệnh, ghi lại sự việc.",
+      "e": "Thông tư 23/2011 (Điều 6 khoản 1 điểm c) là căn cứ để điều dưỡng dừng lại khi thấy y lệnh bất thường: quá liều, sai đường dùng, tương tác nguy hiểm, người bệnh có tiền sử dị ứng. Ghi lại thời điểm, người được báo và quyết định của bác sĩ. Thực hiện máy móc một y lệnh sai có thể khiến điều dưỡng cùng chịu trách nhiệm.",
+      "c": "TT 23/2011/TT-BYT, Điều 6 khoản 1 điểm c",
+      "k": [
+        "Chưa thực hiện",
+        "báo lại bác sĩ",
+        "ghi lại"
+      ]
+    },
+    {
+      "n": 86,
+      "b": 5,
+      "q": "Khi kê thuốc, thầy thuốc phải khai thác những thuốc người bệnh đã dùng trong khoảng thời gian nào trước nhập viện?",
+      "a": "Trong vòng 24 giờ trước khi nhập viện (cùng tiền sử dùng thuốc, dị ứng).",
+      "e": "Khai thác thuốc đã dùng trong 24 giờ giúp tránh dùng trùng, quá liều hoặc tương tác với thuốc người bệnh mang từ nhà. Đây cũng là bước đầu của đối chiếu thuốc khi nhập viện. Điều dưỡng hỗ trợ bằng cách hỏi người bệnh, người nhà và kiểm tra thuốc mang theo.",
+      "c": "TT 23/2011/TT-BYT, Điều 3 khoản 1",
+      "k": [
+        "24 giờ",
+        "tiền sử dùng thuốc, dị ứng"
+      ]
+    },
+    {
+      "n": 87,
+      "b": 5,
+      "q": "Kể bốn nhóm thuốc phải đánh số ngày dùng.",
+      "a": "Kháng sinh, corticoid, thuốc điều trị lao, thuốc gây nghiện, hướng thần (và thuốc phóng xạ).",
+      "e": "Đánh số ngày giúp theo dõi thời gian dùng và nhắc đánh giá lại: kháng sinh (tránh dùng kéo dài gây kháng thuốc), corticoid (tác dụng phụ khi dùng lâu), thuốc lao (đủ liệu trình), thuốc gây nghiện, hướng thần (kiểm soát chặt). Thông tư 23/2011 cũng yêu cầu không viết tắt tên thuốc; sửa chữa phải ký xác nhận bên cạnh.",
+      "c": "TT 23/2011/TT-BYT, Điều 3",
+      "k": [
+        "Kháng sinh",
+        "corticoid",
+        "thuốc điều trị lao",
+        "thuốc gây nghiện, hướng thần"
+      ]
+    },
+    {
+      "n": 88,
+      "b": 5,
+      "q": "Phiếu công khai thuốc hằng ngày dùng để làm gì?",
+      "a": "Ghi thuốc, dịch vụ dùng trong ngày; người bệnh hoặc người nhà ký xác nhận; để tại giường bệnh.",
+      "e": "Phiếu công khai giúp người bệnh biết mình được dùng thuốc, dịch vụ gì, bảo đảm minh bạch và có thể phát hiện nhầm lẫn. Người bệnh hoặc người nhà ký xác nhận hằng ngày. Trên bệnh án điện tử, thông tin công khai có thể hiển thị trên màn hình, ứng dụng hoặc bản in theo quy định của bệnh viện.",
+      "c": "TT 23/2011/TT-BYT, Điều 6 (sửa bởi TT 50/2017/TT-BYT)",
+      "k": [
+        "người bệnh hoặc người nhà ký xác nhận",
+        "tại giường bệnh"
+      ]
+    },
+    {
+      "n": 89,
+      "b": 5,
+      "q": "Kể các nhóm thuốc phải kiểm soát đặc biệt.",
+      "a": "Thuốc gây nghiện, hướng thần, tiền chất, phóng xạ, thuốc độc, nguyên liệu tương ứng và thuốc thuộc danh mục cấm trong một số ngành, lĩnh vực.",
+      "e": "Các thuốc này có nguy cơ lạm dụng, gây nghiện hoặc gây hại cao nên được kiểm soát chặt từ khâu nhập, cấp phát, sử dụng đến hủy. Tại khoa phải có sổ theo dõi, giao nhận, trả lại ống, vỏ và thuốc thừa theo quy định.",
+      "c": "Luật Dược, Điều 2 khoản 26; TT 18/2026/TT-BYT",
+      "k": [
+        "gây nghiện",
+        "hướng thần",
+        "tiền chất",
+        "phóng xạ",
+        "thuốc độc"
+      ]
+    },
+    {
+      "n": 90,
+      "b": 5,
+      "q": "Thông tư nào hiện quy định về thuốc phải kiểm soát đặc biệt và thay văn bản nào?",
+      "a": "Thông tư 18/2026/TT-BYT, thay Thông tư 20/2017 từ 16/7/2026.",
+      "e": "Thông tư 18/2026/TT-BYT (ngày 01/6/2026) quy định chi tiết Luật Dược về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt. Khi tra cứu quy định về sổ sách, bảo quản, hủy thuốc gây nghiện, hướng thần tại khoa, cần dùng văn bản này thay cho Thông tư 20/2017.",
+      "c": "TT 18/2026/TT-BYT",
+      "k": [
+        "Thông tư 18/2026/TT-BYT",
+        "16/7/2026"
+      ]
+    },
+    {
+      "n": 91,
+      "b": 5,
+      "q": "Thuốc gây nghiện trong tủ trực tại khoa được bảo quản thế nào?",
+      "a": "Để ngăn riêng, có khóa, theo danh mục và cơ số được duyệt, do điều dưỡng trực giữ.",
+      "e": "Tủ thuốc trực có danh mục và cơ số do giám đốc bệnh viện duyệt. Thuốc gây nghiện, hướng thần phải để ngăn riêng, có khóa; bàn giao giữa các ca có ký nhận; dùng xong ghi sổ và bù cơ số. Mất hoặc chênh lệch số lượng phải báo cáo ngay.",
+      "c": "TT 23/2011/TT-BYT, Điều 7; TT 18/2026/TT-BYT",
+      "k": [
+        "ngăn riêng",
+        "có khóa",
+        "điều dưỡng trực giữ"
+      ]
+    },
+    {
+      "n": 92,
+      "b": 5,
+      "q": "Phản ứng có hại của thuốc (ADR) là gì?",
+      "a": "Phản ứng không mong muốn, có hại đến sức khỏe, có thể xảy ra ở liều dùng bình thường.",
+      "e": "Điểm mấu chốt: ADR xảy ra ở liều dùng bình thường, nên không tự động là sai sót. Ví dụ phát ban sau dùng kháng sinh đúng liều. Điều dưỡng thường là người phát hiện đầu tiên, cần ngừng thuốc khi nghi ngờ phản ứng nặng, báo bác sĩ, ghi hồ sơ và tham gia báo cáo theo quy định của bệnh viện.",
+      "c": "Luật Dược, Điều 2 khoản 35",
+      "k": [
+        "không mong muốn",
+        "có hại",
+        "liều dùng bình thường"
+      ]
+    },
+    {
+      "n": 93,
+      "b": 5,
+      "q": "Cảnh giác dược là gì?",
+      "a": "Việc phát hiện, đánh giá và phòng tránh các bất lợi liên quan đến quá trình sử dụng thuốc.",
+      "e": "Cảnh giác dược bao gồm cả ADR, sai sót trong sử dụng thuốc, thuốc kém chất lượng và thất bại điều trị. Mỗi bệnh viện có đơn vị thông tin thuốc, cảnh giác dược; báo cáo được gửi về Trung tâm DI & ADR quốc gia. Báo cáo giúp phát hiện nguy cơ mới mà thử nghiệm lâm sàng chưa thấy.",
+      "c": "Luật Dược, Điều 2 khoản 41",
+      "k": [
+        "phát hiện, đánh giá và phòng tránh"
+      ]
+    },
+    {
+      "n": 94,
+      "b": 5,
+      "q": "Văn bản nào hướng dẫn giám sát phản ứng có hại của thuốc tại cơ sở khám, chữa bệnh?",
+      "a": "Quyết định 29/QĐ-BYT (2022); hướng dẫn quốc gia về cảnh giác dược là Quyết định 122/QĐ-BYT (2021).",
+      "e": "Quyết định 29/QĐ-BYT hướng dẫn bệnh viện tổ chức giám sát ADR: phát hiện, xử trí, báo cáo, phân tích. Quyết định 122/QĐ-BYT là hướng dẫn quốc gia về cảnh giác dược nói chung. Hai văn bản là hướng dẫn chuyên môn (quyết định), không phải văn bản quy phạm pháp luật.",
+      "c": "QĐ 29/QĐ-BYT; QĐ 122/QĐ-BYT",
+      "k": [
+        "Quyết định 29/QĐ-BYT",
+        "Quyết định 122/QĐ-BYT"
+      ]
+    },
+    {
+      "n": 95,
+      "b": 5,
+      "q": "Sai sót trong sử dụng thuốc có thể xảy ra ở những khâu nào?",
+      "a": "Kê đơn, sao chép y lệnh, cấp phát, thực hiện (cho thuốc) và theo dõi.",
+      "e": "Sai sót có thể xảy ra ở bất kỳ khâu nào và thường do nhiều lỗi nhỏ nối tiếp. Khâu thực hiện (điều dưỡng cho thuốc) là khâu cuối nên sai sót ở đây dễ tới người bệnh. Sai sót phải được báo cáo như sự cố y khoa để phân tích nguyên nhân gốc và sửa hệ thống.",
+      "c": "NCC MERP; QĐ 122/QĐ-BYT",
+      "k": [
+        "Kê đơn",
+        "sao chép y lệnh",
+        "cấp phát",
+        "thực hiện",
+        "theo dõi"
+      ]
+    },
+    {
+      "n": 96,
+      "b": 5,
+      "q": "Phân biệt tương tác thuốc và tương kỵ.",
+      "a": "Tương tác xảy ra trong cơ thể, làm đổi tác dụng hoặc nồng độ thuốc. Tương kỵ là phản ứng lý, hóa ngoài cơ thể (bơm tiêm, túi dịch, dây truyền) gây kết tủa, đổi màu, mất tác dụng.",
+      "e": "Tương tác: ví dụ dùng chung hai thuốc chống đông làm tăng nguy cơ chảy máu; cần bác sĩ, dược sĩ đánh giá. Tương kỵ: ví dụ ceftriaxon với dịch truyền chứa canxi tạo kết tủa trong dây truyền. Điều dưỡng ngăn tương kỵ bằng cách tra bảng tương kỵ, tráng dây giữa các thuốc, dùng đường truyền riêng khi cần.",
+      "c": "Dược thư quốc gia Việt Nam (2022)",
+      "k": [
+        "trong cơ thể",
+        "ngoài cơ thể",
+        "kết tủa"
+      ]
+    },
+    {
+      "n": 97,
+      "b": 5,
+      "q": "Kể ba thuốc nguy cơ cao điển hình.",
+      "a": "Kali clorid đậm đặc, insulin, thuốc chống đông, opioid (chọn ba).",
+      "e": "Thuốc nguy cơ cao không nhất thiết hay bị nhầm hơn, nhưng khi nhầm thì hậu quả rất nặng (ngừng tim, hạ đường huyết, chảy máu, suy hô hấp). Biện pháp bảo vệ: bảo quản riêng, nhãn cảnh báo, chuẩn hóa nồng độ, kiểm tra kép độc lập, dùng bơm tiêm điện có giới hạn liều.",
+      "c": "TT 21/2013/TT-BYT; ISMP (2024)",
+      "k": [
+        "Kali clorid đậm đặc",
+        "insulin",
+        "thuốc chống đông",
+        "opioid"
+      ]
+    },
+    {
+      "n": 98,
+      "b": 5,
+      "q": "Thuốc LASA là gì?",
+      "a": "Thuốc nhìn giống, đọc giống (tên hoặc bao bì giống nhau), dễ nhầm khi kê, cấp phát, thực hiện.",
+      "e": "Ví dụ các cặp tên gần giống hoặc cùng hãng có bao bì giống nhau. Biện pháp: để xa nhau trong tủ, dán nhãn cảnh báo, viết tên kiểu chữ hoa xen kẽ (Tall Man) để làm nổi bật phần khác nhau, đọc to tên thuốc khi đối chiếu, quét mã vạch.",
+      "c": "WHO",
+      "k": [
+        "nhìn giống, đọc giống",
+        "dễ nhầm"
+      ]
+    },
+    {
+      "n": 99,
+      "b": 5,
+      "q": "Kiểm tra kép độc lập là gì và dùng khi nào?",
+      "a": "Hai người có chuyên môn kiểm tra riêng rẽ thuốc, liều, cài đặt bơm; dùng có chọn lọc cho thuốc, bước nguy cơ cao.",
+      "e": "\"Độc lập\" nghĩa là người thứ hai tự kiểm tra từ đầu (y lệnh, thuốc, liều, cài đặt), không chỉ nhìn và đồng ý với người thứ nhất. Áp dụng có chọn lọc cho bước nguy cơ cao (insulin, heparin, opioid, hóa trị, kali clorid đậm đặc); áp dụng tràn lan làm giảm hiệu quả.",
+      "c": "ISMP",
+      "k": [
+        "Hai người",
+        "riêng rẽ",
+        "có chọn lọc",
+        "nguy cơ cao"
+      ]
+    },
+    {
+      "n": 100,
+      "b": 5,
+      "q": "Đối chiếu thuốc được thực hiện ở những thời điểm nào?",
+      "a": "Mỗi lần chuyển tiếp chăm sóc: nhập viện, chuyển khoa, ra viện.",
+      "e": "Thời điểm chuyển tiếp là lúc dễ bỏ sót, trùng lặp thuốc hoặc sai liều. Quy trình gồm: lập danh sách đầy đủ thuốc người bệnh đang dùng, so với y lệnh mới, xử lý từng điểm khác biệt cùng bác sĩ và ghi lại. Khi ra viện, hướng dẫn người bệnh rõ thuốc nào tiếp tục, thuốc nào ngừng.",
+      "c": "WHO High 5s",
+      "k": [
+        "nhập viện",
+        "chuyển khoa",
+        "ra viện"
+      ]
+    },
+    {
+      "n": 101,
+      "b": 5,
+      "q": "Y lệnh miệng chỉ được dùng khi nào và người nhận phải làm gì?",
+      "a": "Chỉ khi cấp cứu; người nhận ghi lại, đọc lại cho người ra y lệnh xác nhận; bác sĩ ký bổ sung sau.",
+      "e": "Y lệnh miệng có nguy cơ nghe nhầm tên thuốc, liều. Quy trình \"ghi lại – đọc lại – xác nhận\" giúp phát hiện nhầm ngay. Không nhận y lệnh miệng cho những trường hợp không cấp cứu; bác sĩ phải ký xác nhận y lệnh vào hồ sơ càng sớm càng tốt theo quy định của bệnh viện.",
+      "c": "Thực hành an toàn người bệnh; quy định bệnh viện",
+      "k": [
+        "Chỉ khi cấp cứu",
+        "ghi lại, đọc lại",
+        "ký bổ sung"
+      ]
+    },
+    {
+      "n": 102,
+      "b": 5,
+      "q": "Quét mã vạch khi cho thuốc (BCMA) đối chiếu những gì?",
+      "a": "Mã vòng tay người bệnh và mã thuốc tại giường, để hệ thống kiểm tra 5 đúng trước khi cho thuốc.",
+      "e": "BCMA giúp phát hiện sai người, sai thuốc, sai liều, sai giờ trước khi cho. Hiệu quả phụ thuộc vào việc dùng đúng: quét tại giường, không in thêm vòng tay để quét ở quầy, không bỏ qua cảnh báo khi chưa tìm hiểu lý do.",
+      "c": "Bài 5",
+      "k": [
+        "Mã vòng tay",
+        "mã thuốc",
+        "5 đúng"
+      ]
+    },
+    {
+      "n": 103,
+      "b": 5,
+      "q": "Trên eMAR, điều dưỡng xác nhận đã cho thuốc khi nào và bằng gì?",
+      "a": "Ngay khi cho thuốc, bằng tài khoản (chữ ký điện tử) của chính mình.",
+      "e": "Xác nhận ngay khi cho thuốc bảo đảm ghi chép đúng thời điểm, tránh ghi trước khi cho hoặc ghi dồn cuối ca. Dùng tài khoản của người khác là vi phạm và làm sai lệch chứng cứ, vì nhật ký hệ thống sẽ ghi người khác là người cho thuốc.",
+      "c": "TT 23/2011/TT-BYT, Điều 6 khoản 3; TT 13/2025/TT-BYT",
+      "k": [
+        "Ngay khi cho thuốc",
+        "của chính mình"
+      ]
+    },
+    {
+      "n": 104,
+      "b": 5,
+      "q": "Hội đồng Thuốc và điều trị được quy định tại văn bản nào?",
+      "a": "Thông tư 21/2013/TT-BYT.",
+      "e": "Hội đồng Thuốc và điều trị tư vấn cho giám đốc về danh mục thuốc, xây dựng hướng dẫn điều trị, giám sát ADR và sai sót trong sử dụng thuốc, quản lý thuốc nguy cơ cao. Điều dưỡng có thể là thành viên hoặc tham gia qua báo cáo, đề xuất cải tiến.",
+      "c": "TT 21/2013/TT-BYT",
+      "k": [
+        "*"
+      ]
+    },
+    {
+      "n": 105,
+      "b": 5,
+      "q": "Thuốc chỉ ghi hạn dùng là tháng, năm thì hết hạn vào ngày nào?",
+      "a": "Ngày cuối cùng của tháng hết hạn.",
+      "e": "Ví dụ hạn dùng ghi \"03/2027\" thì thuốc được dùng đến hết ngày 31/03/2027. Lưu ý: thuốc đã mở nắp, đã pha hoặc đã rút vào bơm tiêm có thời hạn dùng ngắn hơn theo tờ hướng dẫn; điều dưỡng cần ghi ngày giờ mở, pha lên lọ, túi.",
+      "c": "Luật Dược, Điều 2 khoản 31",
+      "k": [
+        "Ngày cuối cùng"
+      ]
+    },
+    {
+      "n": 106,
+      "b": 5,
+      "q": "Trong quản lý sử dụng kháng sinh, kháng sinh cần được xem xét lại sau bao lâu?",
+      "a": "Sau 48–72 giờ (đánh giá tiếp tục, xuống thang, chuyển tiêm sang uống).",
+      "e": "Đánh giá lại sau 48–72 giờ dựa trên diễn biến lâm sàng và kết quả vi sinh, để quyết định tiếp tục, đổi, xuống thang hoặc ngừng kháng sinh, chuyển từ tiêm sang uống khi phù hợp. Điều dưỡng góp phần bằng cách đánh số ngày dùng, lấy bệnh phẩm đúng thời điểm và báo thay đổi lâm sàng.",
+      "c": "QĐ 5631/QĐ-BYT (2020)",
+      "k": [
+        "48–72 giờ"
+      ]
+    }
+  ]
+}
