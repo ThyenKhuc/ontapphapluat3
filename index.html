@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học liệu pháp luật điều dưỡng</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e8f1ff, #f7f9fc);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 440px;
+            padding: 30px 24px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0,0,0,.12);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 23px;
+            color: #173e70;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #64748b;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .choice {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 17px;
+            margin: 12px 0;
+            border: 1px solid #dce5f0;
+            border-radius: 13px;
+            text-decoration: none;
+            color: #1e293b;
+            text-align: left;
+            transition: .2s;
+        }
+
+        .choice:hover {
+            background: #eff6ff;
+            border-color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .emoji {
+            font-size: 32px;
+        }
+
+        .choice strong {
+            display: block;
+            font-size: 17px;
+        }
+
+        .choice small {
+            display: block;
+            margin-top: 5px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>HỌC LIỆU PHÁP LUẬT ĐIỀU DƯỠNG</h1>
+
+        <p>
+            Vui lòng lựa chọn giao diện phù hợp
+            với thiết bị của bạn.
+        </p>
+
+        <a class="choice"
+           href="index_bilingual_mobile_linked.html">
+
+            <span class="emoji">📱</span>
+
+            <span>
+                <strong>Điện thoại</strong>
+                <small>Giao diện tối ưu cho màn hình nhỏ</small>
+            </span>
+        </a>
+
+        <a class="choice"
+           href="index_bilingual_desktop_linked.html">
+
+            <span class="emoji">💻</span>
+
+            <span>
+                <strong>Máy tính</strong>
+                <small>Giao diện đầy đủ cho màn hình lớn</small>
+            </span>
+        </a>
+    </main>
+
+</body>
+</html>
